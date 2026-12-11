@@ -1,3 +1,22 @@
-node_modules/
-dist/
+# Godot 4 auto-generated cache and local files
+**/.godot/
+*.import
+export_presets.cfg
+
+# Compiled game builds (upload these via GitHub Releases instead)
+build/
+*.exe
+*.pck
+*.console.exe
+
+# Python cache and raw downloaded datasets
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/*_raw.json
+
+# OS and editor clutter
 .DS_Store
+Thumbs.db
+.vscode/

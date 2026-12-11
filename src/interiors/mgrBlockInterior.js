@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { buildStairFlightWithRailings } from '../core/stairs.js';
 import {
   createBrickPaverTexture,
   createFloorTileTexture,
@@ -6,7 +7,16 @@ import {
   createSignTexture,
   createWoodTexture,
 } from '../core/textures.js';
-import { createDoubleDoorGate } from '../core/doors.js';
+import { createDoubleDoorGate, createHingedDoor } from '../core/doors.js';
+import {
+  addAcademicRoomTech,
+  addInteriorWindow,
+  addOfficeChair,
+  addSpinningCeilingFan,
+  addWashroomPolish,
+  populateLaboratoryRoom,
+} from './labBuilder.js';
+import { addInstancedForest } from '../world/realisticTrees.js';
 
 const FLOOR_HEIGHT = 4.4;
 const NUM_FLOORS = 4;
@@ -73,10 +83,36 @@ export function buildMGRBlockInterior(collisionManager) {
   });
 
   // 3. Build All 4 Floors
+  const liftTriggers = [];
   for (let f = 0; f < NUM_FLOORS; f++) {
     const y = f * FLOOR_HEIGHT;
     const floorNum = f + 1;
     const activeFloorMat = f === 0 ? marbleFloorMat : floorMat;
+
+    // Working 4-Floor Brass & Glass Atrium Elevator (x = -4.6, z = -9.6)
+    const nextF = (f + 1) % NUM_FLOORS;
+    const liftCab = new THREE.Mesh(
+      new THREE.BoxGeometry(2.6, FLOOR_HEIGHT - 0.3, 2.2),
+      new THREE.MeshPhysicalMaterial({ color: 0xbae6fd, transparent: true, opacity: 0.38, roughness: 0.1 })
+    );
+    liftCab.position.set(-4.8, y + (FLOOR_HEIGHT - 0.3) / 2, -9.6);
+    group.add(liftCab);
+    collisionManager.addCenteredBox(-4.8, y + 1.8, -9.6, 2.6, 3.6, 2.2, G, 'MGR Elevator Shaft');
+    const lPad = new THREE.Mesh(
+      new THREE.RingGeometry(0.85, 1.15, 20),
+      new THREE.MeshBasicMaterial({ color: 0xd4a442, side: THREE.DoubleSide })
+    );
+    lPad.rotation.x = -Math.PI / 2;
+    lPad.position.set(-2.0, y + 0.04, -9.6);
+    group.add(lPad);
+    liftTriggers.push({
+      id: `mgr-lift-f${floorNum}`,
+      position: new THREE.Vector3(-2.0, y, -9.6),
+      radius: 2.2,
+      label: `MGR Block Elevator: Floor ${floorNum} → Floor ${nextF + 1}`,
+      action: 'use-lift',
+      targetPos: new THREE.Vector3(-2.0, nextF * FLOOR_HEIGHT, -7.8),
+    });
 
     // Walkable Floor Slabs around both massive courtyards
     _addSlab(group, collisionManager, -56, 56, -27, -11, y, activeFloorMat, G); // North wing
@@ -84,13 +120,27 @@ export function buildMGRBlockInterior(collisionManager) {
     _addSlab(group, collisionManager, -56, -41, -11, 11, y, activeFloorMat, G); // West end wing
     _addSlab(group, collisionManager, 41, 56, -11, 11, y, activeFloorMat, G);   // East end wing
 
-    // Central Spine (x: -7..7, z: -11..11) with Stairwell opening at x: 2.2..6.6, z: -5..5
+    // Central Spine (x: -7..7, z: -11..11) — staggered stairwells (never stair over stair) with solid landings
     if (f === 0) {
       _addSlab(group, collisionManager, -7, 7, -11, 11, y, activeFloorMat, G);
+    } else if (f === 1) {
+      // Floor 2: East stairwell opening (x: 2.4..6.6, z: -5..5)
+      _addSlab(group, collisionManager, -7, 2.4, -11, 11, y, activeFloorMat, G);
+      _addSlab(group, collisionManager, 6.6, 7, -11, 11, y, activeFloorMat, G);
+      _addSlab(group, collisionManager, 2.4, 6.6, -11, -5, y, activeFloorMat, G);
+      _addSlab(group, collisionManager, 2.4, 6.6, 5, 11, y, activeFloorMat, G);
+    } else if (f === 2) {
+      // Floor 3: West stairwell opening (x: -6.6..-2.4, z: -5..5)
+      _addSlab(group, collisionManager, -7, -6.6, -11, 11, y, activeFloorMat, G);
+      _addSlab(group, collisionManager, -2.4, 7, -11, 11, y, activeFloorMat, G);
+      _addSlab(group, collisionManager, -6.6, -2.4, -11, -5, y, activeFloorMat, G);
+      _addSlab(group, collisionManager, -6.6, -2.4, 5, 11, y, activeFloorMat, G);
     } else {
-      _addSlab(group, collisionManager, -7, 2.2, -11, 11, y, activeFloorMat, G);
-      _addSlab(group, collisionManager, 2.2, 7, -11, -5, y, activeFloorMat, G);
-      _addSlab(group, collisionManager, 2.2, 7, 5, 11, y, activeFloorMat, G);
+      // Floor 4: Center stairwell opening (x: -2.1..2.1, z: -5..5)
+      _addSlab(group, collisionManager, -7, -2.1, -11, 11, y, activeFloorMat, G);
+      _addSlab(group, collisionManager, 2.1, 7, -11, 11, y, activeFloorMat, G);
+      _addSlab(group, collisionManager, -2.1, 2.1, -11, -5, y, activeFloorMat, G);
+      _addSlab(group, collisionManager, -2.1, 2.1, 5, 11, y, activeFloorMat, G);
     }
 
     // Courtyard Parapets on Floors 2-4
@@ -184,12 +234,22 @@ export function buildMGRBlockInterior(collisionManager) {
       });
     }
 
-    // Grand Central Staircase inside Central Spine (x: 2.2..6.6, z: -5..5)
-    if (f < NUM_FLOORS - 1) {
-      _buildStairFlight(group, collisionManager, 2.2, 6.6, 5.0, -5.0, y, y + FLOOR_HEIGHT, f === 0 ? brassMat : trimMat, G);
+    // Staggered Central Staircases (F1->F2 East, F2->F3 West, F3->F4 Center)
+    if (f === 0) {
+      _buildStairFlight(group, collisionManager, 2.4, 6.6, 5.0, -5.0, y, y + FLOOR_HEIGHT, brassMat, G);
+    } else if (f === 1) {
+      _buildStairFlight(group, collisionManager, -6.6, -2.4, 5.0, -5.0, y, y + FLOOR_HEIGHT, trimMat, G);
+    } else if (f === 2) {
+      _buildStairFlight(group, collisionManager, -2.1, 2.1, 5.0, -5.0, y, y + FLOOR_HEIGHT, trimMat, G);
     }
 
-    // Floor Directory Sign in Central Spine
+    // Floor Directory & Department Signboard in Central Spine
+    const MGR_DEPTS = [
+      'CHANCELLORATE & ADMINISTRATION • BOARD ROOM',
+      'SCHOOL OF COMPUTER SCIENCE & ENG (SCOPE)',
+      'SCHOOL OF ELECTRONICS ENG (SENSE) • SELECT',
+      'SCHOOL OF MECHANICAL (SMEC) & RESEARCH LAB',
+    ];
     const flLabel = f === 0 ? 'FLOOR 1 — EXECUTIVE OFFICES' : `FLOOR ${floorNum} — CLASSROOMS`;
     const flSign = new THREE.Mesh(
       new THREE.PlaneGeometry(3.6, 0.65),
@@ -203,6 +263,28 @@ export function buildMGRBlockInterior(collisionManager) {
     flSign.position.set(0, y + 3.2, 11.2);
     flSign.rotation.y = Math.PI;
     group.add(flSign);
+
+    const deptSign = new THREE.Mesh(
+      new THREE.PlaneGeometry(4.2, 0.62),
+      new THREE.MeshBasicMaterial({
+        map: createSignTexture(MGR_DEPTS[f], {
+          width: 512, height: 72, bgColor: '#0f172a',
+          textColor: '#fde68a', font: 'bold 20px sans-serif', borderColor: '#d4a442',
+        }),
+      })
+    );
+    deptSign.position.set(-4.8, y + 3.35, -8.45);
+    group.add(deptSign);
+
+    // Sunlit Glazed Windows at East/West Corridor Ends & Floors 2-4 Central Atrium Ends
+    [-1, 1].forEach((dir) => {
+      addInteriorWindow(group, dir * 55.72, y + 2.1, -12.6, dir > 0 ? -Math.PI / 2 : Math.PI / 2, 2.8, 1.75);
+      addInteriorWindow(group, dir * 55.72, y + 2.1, 12.6, dir > 0 ? -Math.PI / 2 : Math.PI / 2, 2.8, 1.75);
+      if (f > 0) {
+        addInteriorWindow(group, dir * 5.5, y + 2.2, 26.72, Math.PI, 3.2, 1.85);
+        addInteriorWindow(group, dir * 5.5, y + 2.2, -26.72, 0, 3.2, 1.85);
+      }
+    });
   }
 
   // Top Roof over Wings & Central Spine (leaving BOTH West & East Courtyards OPEN-TOP to the sky!)
@@ -296,6 +378,7 @@ export function buildMGRBlockInterior(collisionManager) {
     cameraBounds: { minX: -54.8, maxX: 54.8, minY: 0.6, maxY: 24.0, minZ: -26.0, maxZ: 26.0 },
     exitTrigger,
     backExitTrigger,
+    liftTriggers,
     update(dt) {
       for (let i = 0; i < fanBlades.length; i++) {
         fanBlades[i].rotation.y += dt * 7.5;
@@ -374,10 +457,23 @@ function _buildLuxuriousFirstFloor(group, collisionManager, mats) {
     _addWall(group, collisionManager, xMin, wallH / 2, cz, 0.22, wallH, 10, wallMat, G);
     _addWall(group, collisionManager, xMax, wallH / 2, cz, 0.22, wallH, 10, wallMat, G);
 
-    // Corridor wall with wide glass/mahogany doorway
+    // Corridor wall with interactive mahogany doorway
     const doorZ = off.doorSide === 'north' ? off.zMin : off.zMax;
     _addWall(group, collisionManager, off.x - 3.2, wallH / 2, doorZ, 4.0, wallH, 0.24, wallMat, G);
     _addWall(group, collisionManager, off.x + 3.2, wallH / 2, doorZ, 4.0, wallH, 0.24, wallMat, G);
+    const execDoor = createHingedDoor({
+      width: 2.2,
+      height: 2.75,
+      wallThick: 0.24,
+      style: 'oak',
+      swingAngle: off.doorSide === 'north' ? 1.38 : -1.38,
+      groupId: G,
+      worldX: off.x,
+      worldY: 0,
+      worldZ: doorZ,
+    });
+    execDoor.root.position.set(off.x, 0, doorZ);
+    group.add(execDoor.root);
 
     // Gold-on-Mahogany Executive Nameplate
     const plaque = new THREE.Mesh(
@@ -449,20 +545,18 @@ function _buildCourtyardGarden(group, collisionManager, cx, cz, w, d, G) {
   pathEW.position.set(cx, 0.032, cz);
   group.add(pathNS, pathEW);
 
-  const trunkMat = new THREE.MeshStandardMaterial({ color: 0x6b4b32, roughness: 0.9 });
-  const crownMat = new THREE.MeshStandardMaterial({ color: 0x3b8c32, roughness: 0.85 });
-  [[-9, -5.5], [9, -5.5], [-9, 5.5], [9, 5.5]].forEach(([dx, dz]) => {
-    const tx = cx + dx;
-    const tz = cz + dz;
-    const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.28, 3.0, 7), trunkMat);
-    trunk.position.set(tx, 1.5, tz);
-    trunk.castShadow = true;
-    const crown = new THREE.Mesh(new THREE.DodecahedronGeometry(1.7, 1), crownMat);
-    crown.position.set(tx, 3.6, tz);
-    crown.castShadow = true;
-    group.add(trunk, crown);
-    collisionManager.addCenteredBox(tx, 1.5, tz, 0.65, 3.0, 0.65, G, 'Courtyard Tree');
-  });
+  const treeCoords = [[-9, -5.5], [9, -5.5], [-9, 5.5], [9, 5.5]];
+  addInstancedForest(
+    group,
+    collisionManager,
+    treeCoords.map(([dx, dz], idx) => ({
+      x: cx + dx,
+      z: cz + dz,
+      scale: 0.85,
+      kind: idx % 2 === 0 ? 'broadleaf' : 'palm',
+    })),
+    G
+  );
 }
 
 function _addSlab(group, collisionManager, xMin, xMax, zMin, zMax, y, mat, G) {
@@ -550,16 +644,55 @@ function _buildClassroomUnit(group, collisionManager, cfg) {
   if (doorSide === 'north') plaque.rotation.y = Math.PI;
   group.add(plaque);
 
-  const door = new THREE.Mesh(new THREE.BoxGeometry(1.0, 2.45, 0.08), doorMat);
   const inwardDir = doorSide === 'north' ? 1 : -1;
-  door.position.set(cx - 1.0, y + 1.22, doorZ + inwardDir * 0.55);
-  door.rotation.y = Math.PI / 2;
-  group.add(door);
+  const hDoor = createHingedDoor({
+    width: 2.15,
+    height: 2.6,
+    wallThick: 0.24,
+    style: 'oak',
+    swingAngle: inwardDir * 1.4,
+    groupId: G,
+    worldX: cx,
+    worldY: y,
+    worldZ: doorZ,
+  });
+  hDoor.root.position.set(cx, y, doorZ);
+  group.add(hDoor.root);
 
-  // Raised Wooden Teacher Dais & Dual Whiteboards on West Wall
+  if (code === '412 A') {
+    populateLaboratoryRoom(group, collisionManager, {
+      type: 'research',
+      xMin,
+      xMax,
+      zMin,
+      zMax,
+      y,
+      doorSide,
+      floorH: FLOOR_HEIGHT,
+      G,
+    });
+    return;
+  }
+
+  // Raised Wooden Teacher Dais, Dual Whiteboards, Smartboard + Wall Clock + AC + Projector + Noticeboard
   const dais = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.22, 6.0), woodMat);
   dais.position.set(xMin + 1.0, y + 0.11, cz);
   group.add(dais);
+  addAcademicRoomTech(group, {
+    frontWallX: xMin + 0.18,
+    frontWallY: y + 2.0,
+    frontWallZ: cz + 1.4,
+    facingRotY: Math.PI / 2,
+    sideWallX: cx,
+    sideWallZ: doorSide === 'north' ? zMax - 0.16 : zMin + 0.16,
+    sideRotY: doorSide === 'north' ? Math.PI : 0,
+    roomCenterX: cx,
+    roomCenterZ: cz,
+    ceilY: y + FLOOR_HEIGHT - 0.2,
+    boardTitle: `MGR ${code} • LECTURE HALL`,
+    boardLines: ['Distributed Systems & AI', 'Core Engineering Design'],
+  });
+  addOfficeChair(group, xMin + 1.15, y + 0.22, cz - 1.5, Math.PI / 2);
 
   [-1.6, 1.4].forEach((bz) => {
     const wb = new THREE.Mesh(new THREE.BoxGeometry(0.08, 1.3, 2.5), whiteboardMat);
@@ -574,36 +707,34 @@ function _buildClassroomUnit(group, collisionManager, cfg) {
   bin.position.set(xMin + 0.7, y + 0.29, cz + 3.4);
   group.add(bin);
 
-  // 3 Rows of Student Desks & Benches facing West wall
-  [-0.8, 1.2, 3.2].forEach((dx) => {
+  // Varied Classroom Seating (Tiered Lecture Hall for even rooms, Standard Desks for odd)
+  const isTiered = parseInt(code, 10) % 2 === 0;
+  [-0.8, 1.2, 3.2].forEach((dx, rowIdx) => {
+    const tierOffset = isTiered ? rowIdx * 0.12 : 0;
     [-2.0, 2.0].forEach((dz) => {
       const rx = cx + dx;
       const rz = cz + dz;
       const top = new THREE.Mesh(deskTopGeo, woodMat);
       top.rotation.y = Math.PI / 2;
-      top.position.set(rx - 0.22, y + 0.75, rz);
+      top.position.set(rx - 0.22, y + 0.75 + tierOffset, rz);
       const seat = new THREE.Mesh(benchSeatGeo, woodMat);
       seat.rotation.y = Math.PI / 2;
-      seat.position.set(rx + 0.22, y + 0.44, rz);
+      seat.position.set(rx + 0.22, y + 0.44 + tierOffset, rz);
       const legL = new THREE.Mesh(legGeo, metalMat);
       legL.rotation.y = Math.PI / 2;
-      legL.position.set(rx, y + 0.36, rz - 1.25);
+      legL.position.set(rx, y + 0.36 + tierOffset / 2, rz - 1.25);
       const legR = new THREE.Mesh(legGeo, metalMat);
       legR.rotation.y = Math.PI / 2;
-      legR.position.set(rx, y + 0.36, rz + 1.25);
+      legR.position.set(rx, y + 0.36 + tierOffset / 2, rz + 1.25);
       group.add(top, seat, legL, legR);
       collisionManager.addCenteredBox(rx, y + 0.45, rz, 0.95, 0.9, 3.0, G, 'Classroom Desk');
     });
   });
 
-  // Ceiling Fan
-  const fan = new THREE.Group();
-  fan.position.set(cx, y + FLOOR_HEIGHT - 0.55, cz);
-  const b1 = new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.03, 0.14), metalMat);
-  const b2 = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.03, 1.4), metalMat);
-  fan.add(b1, b2);
-  group.add(fan);
+  // Ceiling Fan (downrod, motor housing & 3 angled aerodynamic blades)
+  const fan = addSpinningCeilingFan(group, cx, y + FLOOR_HEIGHT - 0.12, cz, 0.72);
   fanBlades.push(fan);
+  void metalMat;
   void glassMat;
 }
 
@@ -632,40 +763,57 @@ function _buildWashroomUnit(group, collisionManager, cfg) {
   sign.rotation.y = doorSide === 'east' ? Math.PI / 2 : -Math.PI / 2;
   group.add(sign);
 
-  // Sink Counter
-  const counterX = doorSide === 'east' ? xMax - 2.2 : xMin + 2.2;
-  const counter = new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.85, 5.2), ceramicMat);
+  // Granite/Porcelain Vanity Counter, Recessed Washbasins, Chrome Faucets, Backlit Mirror & Soap Dispensers
+  const chromeMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, roughness: 0.14, metalness: 0.9 });
+  const mirrorMat = new THREE.MeshStandardMaterial({ color: 0xcbe6f7, roughness: 0.05, metalness: 0.94, envMapIntensity: 2.0 });
+  const counterX = doorSide === 'east' ? xMax - 1.2 : xMin + 1.2;
+  const fDir = doorSide === 'east' ? -1 : 1;
+  const counter = new THREE.Mesh(new THREE.BoxGeometry(0.95, 0.85, 5.4), ceramicMat);
   counter.position.set(counterX, y + 0.425, cz);
-  group.add(counter);
-  collisionManager.addCenteredBox(counterX, y + 0.45, cz, 1.0, 0.9, 5.2, G, 'Washroom Sink');
+  const mirror = new THREE.Mesh(new THREE.PlaneGeometry(5.0, 1.15), mirrorMat);
+  mirror.position.set(counterX - fDir * 0.46, y + 1.65, cz);
+  mirror.rotation.y = fDir < 0 ? -Math.PI / 2 : Math.PI / 2;
+  group.add(counter, mirror);
+  collisionManager.addCenteredBox(counterX, y + 0.45, cz, 0.95, 0.9, 5.4, G, 'Washroom Sink');
 
-  // 3 Washroom Stalls
-  const stallX = doorSide === 'east' ? xMin + 1.6 : xMax - 1.6;
-  [-3.0, 0, 3.0].forEach((sz) => {
-    _addWall(group, collisionManager, stallX, y + 1.1, cz + sz - 1.2, 2.8, 2.2, 0.12, doorMat, G);
-    const stallDoor = new THREE.Mesh(new THREE.BoxGeometry(0.08, 2.0, 1.0), doorMat);
-    stallDoor.position.set(stallX + (doorSide === 'east' ? 1.4 : -1.4), y + 1.0, cz + sz);
-    group.add(stallDoor);
+  [-1.8, 0, 1.8].forEach((sz) => {
+    const basin = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.16, 0.1, 12), ceramicMat);
+    basin.position.set(counterX, y + 0.88, cz + sz);
+    const tap = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.022, 0.18, 8), chromeMat);
+    tap.position.set(counterX - fDir * 0.24, y + 0.96, cz + sz);
+    const soap = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.14, 8), chromeMat);
+    soap.position.set(counterX - fDir * 0.24, y + 0.94, cz + sz + 0.3);
+    group.add(basin, tap, soap);
   });
+
+  // 3 Partitioned Toilet Stalls with Western Porcelain Toilets & Interactive Hinged Doors
+  const stallX = doorSide === 'east' ? xMin + 1.6 : xMax - 1.6;
+  [-3.0, 0, 3.0].forEach((sz, idx) => {
+    _addWall(group, collisionManager, stallX, y + 1.1, cz + sz - 1.2, 2.8, 2.2, 0.12, doorMat, G);
+    const sDoor = createHingedDoor({
+      width: 1.0,
+      height: 1.9,
+      wallThick: 0.08,
+      style: 'steel',
+      hasVisionGlass: false,
+      swingAngle: fDir * (idx === 1 ? 0.55 : 1.35),
+      groupId: G,
+      worldX: stallX + (doorSide === 'east' ? 1.4 : -1.4),
+      worldY: y,
+      worldZ: cz + sz,
+    });
+    sDoor.root.rotation.y = Math.PI / 2;
+    sDoor.root.position.set(stallX + (doorSide === 'east' ? 1.4 : -1.4), y, cz + sz);
+    const bowl = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.14, 0.38, 12), ceramicMat);
+    bowl.position.set(stallX - fDir * 0.5, y + 0.2, cz + sz);
+    const tank = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.38, 0.42), ceramicMat);
+    tank.position.set(stallX - fDir * 0.8, y + 0.6, cz + sz);
+    group.add(sDoor.root, bowl, tank);
+  });
+
+  addWashroomPolish(group, doorX - fDir * 0.2, y, cz + 2.5, fDir > 0 ? Math.PI / 2 : -Math.PI / 2, cx, cz);
 }
 
 function _buildStairFlight(group, collisionManager, xMin, xMax, zStart, zEnd, yStart, yEnd, mat, G) {
-  const steps = 15;
-  const w = xMax - xMin;
-  const dz = (zEnd - zStart) / steps;
-  const dy = (yEnd - yStart) / steps;
-
-  for (let i = 0; i < steps; i++) {
-    const step = new THREE.Mesh(new THREE.BoxGeometry(w, dy, Math.abs(dz)), mat);
-    step.position.set(
-      (xMin + xMax) / 2,
-      yStart + dy * (i + 0.5),
-      zStart + dz * (i + 0.5)
-    );
-    step.castShadow = true;
-    step.receiveShadow = true;
-    group.add(step);
-  }
-
-  collisionManager.addRamp(xMin, xMax, Math.min(zStart, zEnd), Math.max(zStart, zEnd), 'z', zStart, zEnd, yStart, yEnd, G);
+  buildStairFlightWithRailings(group, collisionManager, xMin, xMax, zStart, zEnd, yStart, yEnd, G, 15);
 }

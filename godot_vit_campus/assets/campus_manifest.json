@@ -1,0 +1,1894 @@
+{
+  "exportedAt": "2026-12-06T16:14:32.644Z",
+  "campusName": "VIT Vellore 3D Campus",
+  "playerSpawn": {
+    "position": [
+      0,
+      1.2,
+      50
+    ],
+    "rotationYDeg": 0
+  },
+  "carSpawn": {
+    "position": [
+      12,
+      1,
+      36
+    ],
+    "rotationYDeg": 0
+  },
+  "models": [
+    {
+      "id": "terrain",
+      "file": "res://assets/models/terrain.glb",
+      "category": "terrain",
+      "meshes": 1,
+      "triangles": 44,
+      "bytes": 1224176,
+      "bounds": {
+        "min": [
+          -230,
+          0,
+          -725
+        ],
+        "max": [
+          1280,
+          0,
+          255
+        ],
+        "center": [
+          525,
+          0,
+          -235
+        ]
+      }
+    },
+    {
+      "id": "roads_and_paths",
+      "file": "res://assets/models/roads_and_paths.glb",
+      "category": "infrastructure",
+      "meshes": 978,
+      "triangles": 589758,
+      "bytes": 48286212,
+      "bounds": {
+        "min": [
+          -474.14,
+          -0.04,
+          -623.78
+        ],
+        "max": [
+          1247.9,
+          9.67,
+          1052.61
+        ],
+        "center": [
+          386.88,
+          4.81,
+          214.42
+        ]
+      }
+    },
+    {
+      "id": "Main_Block",
+      "file": "res://assets/models/Main_Block.glb",
+      "category": "academic",
+      "meshes": 431,
+      "triangles": 52128,
+      "bytes": 6736504,
+      "bounds": {
+        "min": [
+          -57.38,
+          -0.03,
+          -84.5
+        ],
+        "max": [
+          57.38,
+          20.4,
+          53
+        ],
+        "center": [
+          0,
+          10.18,
+          -15.75
+        ]
+      }
+    },
+    {
+      "id": "Main_Gate_Exterior",
+      "file": "res://assets/models/Main_Gate_Exterior.glb",
+      "category": "exterior",
+      "meshes": 626,
+      "triangles": 27248,
+      "bytes": 7907820,
+      "bounds": {
+        "min": [
+          -231.67,
+          -0.01,
+          47
+        ],
+        "max": [
+          236.78,
+          9.54,
+          240.78
+        ],
+        "center": [
+          2.56,
+          4.77,
+          143.89
+        ]
+      }
+    },
+    {
+      "id": "CDMM_Block",
+      "file": "res://assets/models/CDMM_Block.glb",
+      "category": "academic",
+      "meshes": 38,
+      "triangles": 5670,
+      "bytes": 1017132,
+      "bounds": {
+        "min": [
+          -110.3,
+          0,
+          -36.75
+        ],
+        "max": [
+          -66.3,
+          13.3,
+          -5.45
+        ],
+        "center": [
+          -88.3,
+          6.65,
+          -21.1
+        ]
+      }
+    },
+    {
+      "id": "GDN_Hospital",
+      "file": "res://assets/models/GDN_Hospital.glb",
+      "category": "academic",
+      "meshes": 394,
+      "triangles": 35738,
+      "bytes": 3657036,
+      "bounds": {
+        "min": [
+          -125.28,
+          0,
+          -112.29
+        ],
+        "max": [
+          -62.8,
+          12.64,
+          -46.1
+        ],
+        "center": [
+          -94.04,
+          6.32,
+          -79.2
+        ]
+      }
+    },
+    {
+      "id": "Library",
+      "file": "res://assets/models/Library.glb",
+      "category": "academic",
+      "meshes": 42,
+      "triangles": 4866,
+      "bytes": 1542968,
+      "bounds": {
+        "min": [
+          68,
+          0,
+          -60.32
+        ],
+        "max": [
+          111,
+          15.2,
+          -15
+        ],
+        "center": [
+          89.5,
+          7.6,
+          -37.66
+        ]
+      }
+    },
+    {
+      "id": "SMV_Block",
+      "file": "res://assets/models/SMV_Block.glb",
+      "category": "academic",
+      "meshes": 286,
+      "triangles": 30360,
+      "bytes": 6366000,
+      "bounds": {
+        "min": [
+          128.91,
+          0,
+          -80.96
+        ],
+        "max": [
+          198.66,
+          20,
+          -17.3
+        ],
+        "center": [
+          163.78,
+          10,
+          -49.13
+        ]
+      }
+    },
+    {
+      "id": "Anna_Auditorium",
+      "file": "res://assets/models/Anna_Auditorium.glb",
+      "category": "academic",
+      "meshes": 160,
+      "triangles": 4544,
+      "bytes": 1128344,
+      "bounds": {
+        "min": [
+          -40.22,
+          0,
+          -166.22
+        ],
+        "max": [
+          21.5,
+          12.7,
+          -99
+        ],
+        "center": [
+          -9.36,
+          6.35,
+          -132.61
+        ]
+      }
+    },
+    {
+      "id": "Girls_Hostel_12F",
+      "file": "res://assets/models/Girls_Hostel_12F.glb",
+      "category": "hostel",
+      "meshes": 694,
+      "triangles": 173778,
+      "bytes": 15149500,
+      "bounds": {
+        "min": [
+          154.17,
+          -0.01,
+          -16.91
+        ],
+        "max": [
+          260.8,
+          46.45,
+          74
+        ],
+        "center": [
+          207.48,
+          23.22,
+          28.54
+        ]
+      }
+    },
+    {
+      "id": "Technology_Tower",
+      "file": "res://assets/models/Technology_Tower.glb",
+      "category": "academic",
+      "meshes": 140,
+      "triangles": 34259,
+      "bytes": 7735228,
+      "bounds": {
+        "min": [
+          280.67,
+          -0.03,
+          -222.5
+        ],
+        "max": [
+          413.5,
+          35,
+          -130.5
+        ],
+        "center": [
+          347.09,
+          17.48,
+          -176.5
+        ]
+      }
+    },
+    {
+      "id": "Silver_Jubilee_Tower",
+      "file": "res://assets/models/Silver_Jubilee_Tower.glb",
+      "category": "academic",
+      "meshes": 2059,
+      "triangles": 216980,
+      "bytes": 22205256,
+      "bounds": {
+        "min": [
+          753.65,
+          -0.25,
+          -240.63
+        ],
+        "max": [
+          1152.25,
+          33.07,
+          -35.65
+        ],
+        "center": [
+          952.95,
+          16.41,
+          -138.14
+        ]
+      }
+    },
+    {
+      "id": "PRP_And_MGB",
+      "file": "res://assets/models/PRP_And_MGB.glb",
+      "category": "academic",
+      "meshes": 610,
+      "triangles": 50454,
+      "bytes": 8917328,
+      "bounds": {
+        "min": [
+          946.75,
+          -0.23,
+          -228.25
+        ],
+        "max": [
+          1250.33,
+          27.1,
+          -40.4
+        ],
+        "center": [
+          1098.54,
+          13.43,
+          -134.32
+        ]
+      }
+    },
+    {
+      "id": "East_Campus_Hostels",
+      "file": "res://assets/models/East_Campus_Hostels.glb",
+      "category": "hostel",
+      "meshes": 1359,
+      "triangles": 232848,
+      "bytes": 24012180,
+      "bounds": {
+        "min": [
+          404.75,
+          -0.05,
+          -235.83
+        ],
+        "max": [
+          772.75,
+          28.2,
+          -136.5
+        ],
+        "center": [
+          588.75,
+          14.08,
+          -186.17
+        ]
+      }
+    },
+    {
+      "id": "Railway_Corridor",
+      "file": "res://assets/models/Railway_Corridor.glb",
+      "category": "infrastructure",
+      "meshes": 1073,
+      "triangles": 114293,
+      "bytes": 18704124,
+      "bounds": {
+        "min": [
+          -146,
+          -6.58,
+          -385.67
+        ],
+        "max": [
+          1241,
+          9.91,
+          -130.53
+        ],
+        "center": [
+          547.5,
+          1.66,
+          -258.1
+        ]
+      }
+    },
+    {
+      "id": "Walkway_Sheds",
+      "file": "res://assets/models/Walkway_Sheds.glb",
+      "category": "infrastructure",
+      "meshes": 134,
+      "triangles": 17784,
+      "bytes": 1261952,
+      "bounds": {
+        "min": [
+          -126.23,
+          0,
+          -221.8
+        ],
+        "max": [
+          944.23,
+          3.58,
+          36.23
+        ],
+        "center": [
+          409,
+          1.79,
+          -92.79
+        ]
+      }
+    },
+    {
+      "id": "Kalpana_Chawla_Ground",
+      "file": "res://assets/models/Kalpana_Chawla_Ground.glb",
+      "category": "grounds",
+      "meshes": 221,
+      "triangles": 27050,
+      "bytes": 6941024,
+      "bounds": {
+        "min": [
+          39.91,
+          -0.14,
+          -2.16
+        ],
+        "max": [
+          168.09,
+          7.89,
+          50.09
+        ],
+        "center": [
+          104,
+          3.88,
+          23.97
+        ]
+      }
+    },
+    {
+      "id": "Parking_Lot",
+      "file": "res://assets/models/Parking_Lot.glb",
+      "category": "infrastructure",
+      "meshes": 741,
+      "triangles": 99956,
+      "bytes": 10309140,
+      "bounds": {
+        "min": [
+          -111.25,
+          0,
+          -4.25
+        ],
+        "max": [
+          -69,
+          3.85,
+          32.25
+        ],
+        "center": [
+          -90.13,
+          1.92,
+          14
+        ]
+      }
+    },
+    {
+      "id": "Foodys_Greenos",
+      "file": "res://assets/models/Foodys_Greenos.glb",
+      "category": "food",
+      "meshes": 2084,
+      "triangles": 179234,
+      "bytes": 19722268,
+      "bounds": {
+        "min": [
+          191.97,
+          -0.17,
+          -87.9
+        ],
+        "max": [
+          254,
+          11.72,
+          -16.85
+        ],
+        "center": [
+          222.98,
+          5.78,
+          -52.38
+        ]
+      }
+    },
+    {
+      "id": "East_Food_Plaza",
+      "file": "res://assets/models/East_Food_Plaza.glb",
+      "category": "food",
+      "meshes": 1999,
+      "triangles": 284562,
+      "bytes": 25615392,
+      "bounds": {
+        "min": [
+          201.25,
+          -0.1,
+          -140.12
+        ],
+        "max": [
+          323.12,
+          6.25,
+          -3.92
+        ],
+        "center": [
+          262.19,
+          3.08,
+          -72.02
+        ]
+      }
+    },
+    {
+      "id": "Woodys_Garden",
+      "file": "res://assets/models/Woodys_Garden.glb",
+      "category": "food",
+      "meshes": 1918,
+      "triangles": 290740,
+      "bytes": 31356964,
+      "bounds": {
+        "min": [
+          88,
+          -0.01,
+          -222
+        ],
+        "max": [
+          207.6,
+          7.98,
+          -86
+        ],
+        "center": [
+          147.8,
+          3.99,
+          -154
+        ]
+      }
+    },
+    {
+      "id": "VIT_Lake",
+      "file": "res://assets/models/VIT_Lake.glb",
+      "category": "water",
+      "meshes": 456,
+      "triangles": 78953,
+      "bytes": 10069964,
+      "bounds": {
+        "min": [
+          279.35,
+          0,
+          -136.22
+        ],
+        "max": [
+          499.15,
+          13.04,
+          10.81
+        ],
+        "center": [
+          389.25,
+          6.52,
+          -62.71
+        ]
+      }
+    },
+    {
+      "id": "Sports_Complex",
+      "file": "res://assets/models/Sports_Complex.glb",
+      "category": "sports",
+      "meshes": 769,
+      "triangles": 133234,
+      "bytes": 11730612,
+      "bounds": {
+        "min": [
+          -68,
+          0,
+          -221
+        ],
+        "max": [
+          75.25,
+          8.44,
+          -85
+        ],
+        "center": [
+          3.63,
+          4.22,
+          -153
+        ]
+      }
+    },
+    {
+      "id": "TT_Sports",
+      "file": "res://assets/models/TT_Sports.glb",
+      "category": "sports",
+      "meshes": 445,
+      "triangles": 79830,
+      "bytes": 7857580,
+      "bounds": {
+        "min": [
+          195.2,
+          0,
+          -222
+        ],
+        "max": [
+          255.75,
+          3.85,
+          -12
+        ],
+        "center": [
+          225.47,
+          1.92,
+          -117
+        ]
+      }
+    },
+    {
+      "id": "Mens_Hostels_HJ",
+      "file": "res://assets/models/Mens_Hostels_HJ.glb",
+      "category": "hostel",
+      "meshes": 212,
+      "triangles": 87044,
+      "bytes": 8202428,
+      "bounds": {
+        "min": [
+          -54.8,
+          -0.06,
+          -366.25
+        ],
+        "max": [
+          248.8,
+          25.95,
+          -257.72
+        ],
+        "center": [
+          97,
+          12.95,
+          -311.98
+        ]
+      }
+    },
+    {
+      "id": "Mens_Hostels_AC",
+      "file": "res://assets/models/Mens_Hostels_AC.glb",
+      "category": "hostel",
+      "meshes": 463,
+      "triangles": 66640,
+      "bytes": 11242004,
+      "bounds": {
+        "min": [
+          20.95,
+          -0.03,
+          -469.35
+        ],
+        "max": [
+          240.35,
+          16.65,
+          -253.75
+        ],
+        "center": [
+          130.65,
+          8.31,
+          -361.55
+        ]
+      }
+    },
+    {
+      "id": "Mens_Hostels_East_STP",
+      "file": "res://assets/models/Mens_Hostels_East_STP.glb",
+      "category": "hostel",
+      "meshes": 895,
+      "triangles": 149716,
+      "bytes": 17805472,
+      "bounds": {
+        "min": [
+          233.75,
+          -0.11,
+          -469.35
+        ],
+        "max": [
+          484.6,
+          36.3,
+          -222.75
+        ],
+        "center": [
+          359.17,
+          18.1,
+          -346.05
+        ]
+      }
+    },
+    {
+      "id": "Mens_Hostels_North_CO2",
+      "file": "res://assets/models/Mens_Hostels_North_CO2.glb",
+      "category": "hostel",
+      "meshes": 429,
+      "triangles": 93960,
+      "bytes": 12032192,
+      "bounds": {
+        "min": [
+          36.65,
+          0,
+          -594.34
+        ],
+        "max": [
+          319.5,
+          17.91,
+          -462.5
+        ],
+        "center": [
+          178.08,
+          8.95,
+          -528.42
+        ]
+      }
+    },
+    {
+      "id": "Mens_Hostels_FarEast",
+      "file": "res://assets/models/Mens_Hostels_FarEast.glb",
+      "category": "hostel",
+      "meshes": 2312,
+      "triangles": 453056,
+      "bytes": 42364008,
+      "bounds": {
+        "min": [
+          479.39,
+          -0.27,
+          -482.95
+        ],
+        "max": [
+          1136.25,
+          42.27,
+          -260
+        ],
+        "center": [
+          807.82,
+          21,
+          -371.47
+        ]
+      }
+    },
+    {
+      "id": "North_Sports_Pool_Helipad",
+      "file": "res://assets/models/North_Sports_Pool_Helipad.glb",
+      "category": "sports",
+      "meshes": 261,
+      "triangles": 32996,
+      "bytes": 6117908,
+      "bounds": {
+        "min": [
+          475.5,
+          0,
+          -613.25
+        ],
+        "max": [
+          592.22,
+          20.18,
+          -464.75
+        ],
+        "center": [
+          533.86,
+          10.09,
+          -539
+        ]
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "name": "Fountain Plaza",
+      "id": "fountain_plaza",
+      "category": "Campus",
+      "position": [
+        0,
+        1.5,
+        10
+      ]
+    },
+    {
+      "name": "VIT Main Gate",
+      "id": "vit_main_gate",
+      "category": "Campus",
+      "position": [
+        0,
+        1.5,
+        44
+      ]
+    },
+    {
+      "name": "Parking (P)",
+      "id": "parking_p_",
+      "category": "Campus",
+      "position": [
+        -90,
+        1.5,
+        14
+      ]
+    },
+    {
+      "name": "Kalpana Chawla Ground",
+      "id": "kalpana_chawla_ground",
+      "category": "Campus",
+      "position": [
+        104,
+        1.5,
+        24
+      ]
+    },
+    {
+      "name": "Dr. M.G.R Block",
+      "id": "dr_m_g_r_block",
+      "category": "Campus",
+      "position": [
+        0,
+        1.5,
+        -50
+      ]
+    },
+    {
+      "name": "Vellore Main Road",
+      "id": "vellore_main_road",
+      "category": "Campus",
+      "position": [
+        0,
+        1.5,
+        64.5
+      ]
+    },
+    {
+      "name": "Vellore Cinemas",
+      "id": "vellore_cinemas",
+      "category": "Campus",
+      "position": [
+        -180,
+        1.5,
+        111
+      ]
+    },
+    {
+      "name": "McDonald's",
+      "id": "mcdonald_s",
+      "category": "Campus",
+      "position": [
+        -108,
+        1.5,
+        104
+      ]
+    },
+    {
+      "name": "VITTI Bank",
+      "id": "vitti_bank",
+      "category": "Campus",
+      "position": [
+        -32,
+        1.5,
+        105
+      ]
+    },
+    {
+      "name": "Gateway Cafe",
+      "id": "gateway_cafe",
+      "category": "Campus",
+      "position": [
+        46,
+        1.5,
+        103
+      ]
+    },
+    {
+      "name": "Hot Momos",
+      "id": "hot_momos",
+      "category": "Campus",
+      "position": [
+        140,
+        1.5,
+        96
+      ]
+    },
+    {
+      "name": "Vellore Residences",
+      "id": "vellore_residences",
+      "category": "Campus",
+      "position": [
+        0,
+        1.5,
+        195
+      ]
+    },
+    {
+      "name": "CDMM Building",
+      "id": "cdmm_building",
+      "category": "Campus",
+      "position": [
+        -92,
+        1.5,
+        -30
+      ]
+    },
+    {
+      "name": "EV Periyar Library",
+      "id": "ev_periyar_library",
+      "category": "Campus",
+      "position": [
+        92,
+        1.5,
+        -48
+      ]
+    },
+    {
+      "name": "Library Garden",
+      "id": "library_garden",
+      "category": "Campus",
+      "position": [
+        92,
+        1.5,
+        -22
+      ]
+    },
+    {
+      "name": "Anna Auditorium",
+      "id": "anna_auditorium",
+      "category": "Campus",
+      "position": [
+        -16,
+        1.5,
+        -126
+      ]
+    },
+    {
+      "name": "SMV Block",
+      "id": "smv_block",
+      "category": "Campus",
+      "position": [
+        162,
+        1.5,
+        -53.5
+      ]
+    },
+    {
+      "name": "Juice Shop",
+      "id": "juice_shop",
+      "category": "Campus",
+      "position": [
+        132.5,
+        1.5,
+        -56
+      ]
+    },
+    {
+      "name": "Apples Fruit Zone",
+      "id": "apples_fruit_zone",
+      "category": "Campus",
+      "position": [
+        134,
+        1.5,
+        -76
+      ]
+    },
+    {
+      "name": "Amul",
+      "id": "amul",
+      "category": "Campus",
+      "position": [
+        193.5,
+        1.5,
+        -66
+      ]
+    },
+    {
+      "name": "Sugarcane Juice",
+      "id": "sugarcane_juice",
+      "category": "Campus",
+      "position": [
+        195.5,
+        1.5,
+        -53
+      ]
+    },
+    {
+      "name": "Samsung",
+      "id": "samsung",
+      "category": "Campus",
+      "position": [
+        190.5,
+        1.5,
+        -39
+      ]
+    },
+    {
+      "name": "Foodys",
+      "id": "foodys",
+      "category": "Campus",
+      "position": [
+        234,
+        1.5,
+        -28
+      ]
+    },
+    {
+      "name": "Greenos",
+      "id": "greenos",
+      "category": "Campus",
+      "position": [
+        234,
+        1.5,
+        -66
+      ]
+    },
+    {
+      "name": "G.D. Naidu Block",
+      "id": "g_d_naidu_block",
+      "category": "Campus",
+      "position": [
+        -95,
+        1.5,
+        -84
+      ]
+    },
+    {
+      "name": "Health Centre",
+      "id": "health_centre",
+      "category": "Campus",
+      "position": [
+        -114,
+        1.5,
+        -58
+      ]
+    },
+    {
+      "name": "Girls Hostel A Block",
+      "id": "girls_hostel_a_block",
+      "category": "Campus",
+      "position": [
+        213,
+        1.5,
+        18
+      ]
+    },
+    {
+      "name": "Girls Hostel B Block",
+      "id": "girls_hostel_b_block",
+      "category": "Campus",
+      "position": [
+        213,
+        1.5,
+        46
+      ]
+    },
+    {
+      "name": "Gate 3A (Exit)",
+      "id": "gate_3a_exit_",
+      "category": "Campus",
+      "position": [
+        252,
+        1.5,
+        70
+      ]
+    },
+    {
+      "name": "Volleyball Court",
+      "id": "volleyball_court",
+      "category": "Campus",
+      "position": [
+        -26,
+        1.5,
+        -196
+      ]
+    },
+    {
+      "name": "Basketball Court 2",
+      "id": "basketball_court_2",
+      "category": "Campus",
+      "position": [
+        12,
+        1.5,
+        -196
+      ]
+    },
+    {
+      "name": "Tennis Court",
+      "id": "tennis_court",
+      "category": "Campus",
+      "position": [
+        54,
+        1.5,
+        -196
+      ]
+    },
+    {
+      "name": "Basketball Court 1",
+      "id": "basketball_court_1",
+      "category": "Campus",
+      "position": [
+        34,
+        1.5,
+        -124
+      ]
+    },
+    {
+      "name": "Estates Office & CTS",
+      "id": "estates_office_cts",
+      "category": "Campus",
+      "position": [
+        52,
+        1.5,
+        -162
+      ]
+    },
+    {
+      "name": "Woodys (P)",
+      "id": "woodys_p_",
+      "category": "Campus",
+      "position": [
+        141,
+        1.5,
+        -133
+      ]
+    },
+    {
+      "name": "Woodys Garden",
+      "id": "woodys_garden",
+      "category": "Campus",
+      "position": [
+        148,
+        1.5,
+        -192
+      ]
+    },
+    {
+      "name": "TT Volleyball Court",
+      "id": "tt_volleyball_court",
+      "category": "Campus",
+      "position": [
+        230,
+        1.5,
+        -120
+      ]
+    },
+    {
+      "name": "TT Basketball Court",
+      "id": "tt_basketball_court",
+      "category": "Campus",
+      "position": [
+        230,
+        1.5,
+        -164
+      ]
+    },
+    {
+      "name": "Kamdar Opticians",
+      "id": "kamdar_opticians",
+      "category": "Campus",
+      "position": [
+        235,
+        1.5,
+        -208
+      ]
+    },
+    {
+      "name": "East Parking (P)",
+      "id": "east_parking_p_",
+      "category": "Campus",
+      "position": [
+        271,
+        1.5,
+        -48
+      ]
+    },
+    {
+      "name": "DC Bakery",
+      "id": "dc_bakery",
+      "category": "Campus",
+      "position": [
+        273,
+        1.5,
+        -108
+      ]
+    },
+    {
+      "name": "Food Court Plaza",
+      "id": "food_court_plaza",
+      "category": "Campus",
+      "position": [
+        289,
+        1.5,
+        -108
+      ]
+    },
+    {
+      "name": "VIT Lake",
+      "id": "vit_lake",
+      "category": "Campus",
+      "position": [
+        375,
+        1.5,
+        -85
+      ]
+    },
+    {
+      "name": "Technology Tower (TT)",
+      "id": "technology_tower_tt_",
+      "category": "Campus",
+      "position": [
+        338,
+        1.5,
+        -168
+      ]
+    },
+    {
+      "name": "TT Front Garden",
+      "id": "tt_front_garden",
+      "category": "Campus",
+      "position": [
+        338,
+        1.5,
+        -214.22
+      ]
+    },
+    {
+      "name": "MH H Block",
+      "id": "mh_h_block",
+      "category": "Campus",
+      "position": [
+        90,
+        1.5,
+        -336
+      ]
+    },
+    {
+      "name": "MH J Block",
+      "id": "mh_j_block",
+      "category": "Campus",
+      "position": [
+        195,
+        1.5,
+        -336
+      ]
+    },
+    {
+      "name": "Volleyball Court",
+      "id": "volleyball_court",
+      "category": "Campus",
+      "position": [
+        15,
+        1.5,
+        -280
+      ]
+    },
+    {
+      "name": "Basketball Court",
+      "id": "basketball_court",
+      "category": "Campus",
+      "position": [
+        55,
+        1.5,
+        -280
+      ]
+    },
+    {
+      "name": "Open Gym",
+      "id": "open_gym",
+      "category": "Campus",
+      "position": [
+        90,
+        1.5,
+        -280
+      ]
+    },
+    {
+      "name": "Tennis Court",
+      "id": "tennis_court",
+      "category": "Campus",
+      "position": [
+        190,
+        1.5,
+        -280
+      ]
+    },
+    {
+      "name": "MH A Block",
+      "id": "mh_a_block",
+      "category": "Campus",
+      "position": [
+        85,
+        1.5,
+        -402
+      ]
+    },
+    {
+      "name": "MH C Block",
+      "id": "mh_c_block",
+      "category": "Campus",
+      "position": [
+        186,
+        1.5,
+        -402
+      ]
+    },
+    {
+      "name": "Generator Room",
+      "id": "generator_room",
+      "category": "Campus",
+      "position": [
+        70,
+        1.5,
+        -447
+      ]
+    },
+    {
+      "name": "RG Mart",
+      "id": "rg_mart",
+      "category": "Campus",
+      "position": [
+        188,
+        1.5,
+        -447
+      ]
+    },
+    {
+      "name": "One Food World",
+      "id": "one_food_world",
+      "category": "Campus",
+      "position": [
+        27,
+        1.5,
+        -356
+      ]
+    },
+    {
+      "name": "Hair Salon",
+      "id": "hair_salon",
+      "category": "Campus",
+      "position": [
+        90,
+        1.5,
+        -361
+      ]
+    },
+    {
+      "name": "Medical Shop",
+      "id": "medical_shop",
+      "category": "Campus",
+      "position": [
+        228,
+        1.5,
+        -361
+      ]
+    },
+    {
+      "name": "MH D Block",
+      "id": "mh_d_block",
+      "category": "Campus",
+      "position": [
+        288,
+        1.5,
+        -402
+      ]
+    },
+    {
+      "name": "MH D Annex",
+      "id": "mh_d_annex",
+      "category": "Campus",
+      "position": [
+        288,
+        1.5,
+        -447
+      ]
+    },
+    {
+      "name": "MH E Block",
+      "id": "mh_e_block",
+      "category": "Campus",
+      "position": [
+        412,
+        1.5,
+        -402
+      ]
+    },
+    {
+      "name": "MH G Block",
+      "id": "mh_g_block",
+      "category": "Campus",
+      "position": [
+        412,
+        1.5,
+        -447
+      ]
+    },
+    {
+      "name": "Just Bake",
+      "id": "just_bake",
+      "category": "Campus",
+      "position": [
+        329,
+        1.5,
+        -381
+      ]
+    },
+    {
+      "name": "Enzo",
+      "id": "enzo",
+      "category": "Campus",
+      "position": [
+        292,
+        1.5,
+        -354
+      ]
+    },
+    {
+      "name": "Chota Dhobi",
+      "id": "chota_dhobi",
+      "category": "Campus",
+      "position": [
+        292,
+        1.5,
+        -332
+      ]
+    },
+    {
+      "name": "MH Office",
+      "id": "mh_office",
+      "category": "Campus",
+      "position": [
+        392,
+        1.5,
+        -296
+      ]
+    },
+    {
+      "name": "Paid Laundry",
+      "id": "paid_laundry",
+      "category": "Campus",
+      "position": [
+        386,
+        1.5,
+        -352
+      ]
+    },
+    {
+      "name": "Indoor Stadium",
+      "id": "indoor_stadium",
+      "category": "Campus",
+      "position": [
+        342,
+        1.5,
+        -296
+      ]
+    },
+    {
+      "name": "Waste & STP Plant",
+      "id": "waste_stp_plant",
+      "category": "Campus",
+      "position": [
+        442,
+        1.5,
+        -301
+      ]
+    },
+    {
+      "name": "MH F Block",
+      "id": "mh_f_block",
+      "category": "Campus",
+      "position": [
+        201,
+        1.5,
+        -484
+      ]
+    },
+    {
+      "name": "CO2 Research",
+      "id": "co2_research",
+      "category": "Campus",
+      "position": [
+        290,
+        1.5,
+        -483
+      ]
+    },
+    {
+      "name": "MH B Block",
+      "id": "mh_b_block",
+      "category": "Campus",
+      "position": [
+        114,
+        1.5,
+        -515
+      ]
+    },
+    {
+      "name": "MH B Annexe",
+      "id": "mh_b_annexe",
+      "category": "Campus",
+      "position": [
+        92,
+        1.5,
+        -562
+      ]
+    },
+    {
+      "name": "B-Block Workshop",
+      "id": "b_block_workshop",
+      "category": "Campus",
+      "position": [
+        170,
+        1.5,
+        -536
+      ]
+    },
+    {
+      "name": "MH Q Block",
+      "id": "mh_q_block",
+      "category": "Campus",
+      "position": [
+        780,
+        1.5,
+        -358
+      ]
+    },
+    {
+      "name": "MH R Block",
+      "id": "mh_r_block",
+      "category": "Campus",
+      "position": [
+        772,
+        1.5,
+        -318
+      ]
+    },
+    {
+      "name": "MH P Block",
+      "id": "mh_p_block",
+      "category": "Campus",
+      "position": [
+        860,
+        1.5,
+        -334
+      ]
+    },
+    {
+      "name": "MH K Block",
+      "id": "mh_k_block",
+      "category": "Campus",
+      "position": [
+        632,
+        1.5,
+        -272
+      ]
+    },
+    {
+      "name": "MH L Block",
+      "id": "mh_l_block",
+      "category": "Campus",
+      "position": [
+        706,
+        1.5,
+        -272
+      ]
+    },
+    {
+      "name": "MH M Block",
+      "id": "mh_m_block",
+      "category": "Campus",
+      "position": [
+        816,
+        1.5,
+        -271
+      ]
+    },
+    {
+      "name": "MH M Annex",
+      "id": "mh_m_annex",
+      "category": "Campus",
+      "position": [
+        845,
+        1.5,
+        -271
+      ]
+    },
+    {
+      "name": "MH N Block",
+      "id": "mh_n_block",
+      "category": "Campus",
+      "position": [
+        838,
+        1.5,
+        -440
+      ]
+    },
+    {
+      "name": "MH N Annex",
+      "id": "mh_n_annex",
+      "category": "Campus",
+      "position": [
+        850,
+        1.5,
+        -476
+      ]
+    },
+    {
+      "name": "MH T Block",
+      "id": "mh_t_block",
+      "category": "Campus",
+      "position": [
+        996,
+        1.5,
+        -432
+      ]
+    },
+    {
+      "name": "LH S Block",
+      "id": "lh_s_block",
+      "category": "Campus",
+      "position": [
+        996,
+        1.5,
+        -362
+      ]
+    },
+    {
+      "name": "North Campus Parking",
+      "id": "north_campus_parking",
+      "category": "Campus",
+      "position": [
+        914,
+        1.5,
+        -432
+      ]
+    },
+    {
+      "name": "South Hostel Parking",
+      "id": "south_hostel_parking",
+      "category": "Campus",
+      "position": [
+        914,
+        1.5,
+        -362
+      ]
+    },
+    {
+      "name": "Chillout Plaza",
+      "id": "chillout_plaza",
+      "category": "Campus",
+      "position": [
+        898,
+        1.5,
+        -306
+      ]
+    },
+    {
+      "name": "VIT Fields",
+      "id": "vit_fields",
+      "category": "Campus",
+      "position": [
+        1046,
+        1.5,
+        -282
+      ]
+    },
+    {
+      "name": "Swimming Pool",
+      "id": "swimming_pool",
+      "category": "Campus",
+      "position": [
+        548,
+        1.5,
+        -496
+      ]
+    },
+    {
+      "name": "Open Stadium",
+      "id": "open_stadium",
+      "category": "Campus",
+      "position": [
+        550,
+        1.5,
+        -568
+      ]
+    },
+    {
+      "name": "VIT Helipad",
+      "id": "vit_helipad",
+      "category": "Campus",
+      "position": [
+        562,
+        1.5,
+        -584
+      ]
+    },
+    {
+      "name": "Gym, TT & Boxing",
+      "id": "gym_tt_boxing",
+      "category": "Campus",
+      "position": [
+        495,
+        1.5,
+        -578
+      ]
+    },
+    {
+      "name": "Madras Coffee House",
+      "id": "madras_coffee_house",
+      "category": "Campus",
+      "position": [
+        1164,
+        1.5,
+        -206
+      ]
+    },
+    {
+      "name": "PRP Annex",
+      "id": "prp_annex",
+      "category": "Campus",
+      "position": [
+        1164,
+        1.5,
+        -110
+      ]
+    },
+    {
+      "name": "PRP (Pearl Research)",
+      "id": "prp_pearl_research_",
+      "category": "Campus",
+      "position": [
+        1054,
+        1.5,
+        -135
+      ]
+    },
+    {
+      "name": "M.G.B",
+      "id": "m_g_b",
+      "category": "Campus",
+      "position": [
+        1206,
+        1.5,
+        -182
+      ]
+    },
+    {
+      "name": "TT Annexe",
+      "id": "tt_annexe",
+      "category": "Campus",
+      "position": [
+        423,
+        1.5,
+        -173
+      ]
+    },
+    {
+      "name": "Balaji Book Stores",
+      "id": "balaji_book_stores",
+      "category": "Campus",
+      "position": [
+        423,
+        1.5,
+        -191.5
+      ]
+    },
+    {
+      "name": "Mother Teresa Block",
+      "id": "mother_teresa_block",
+      "category": "Campus",
+      "position": [
+        480,
+        1.5,
+        -195
+      ]
+    },
+    {
+      "name": "Jhansi Rani Block",
+      "id": "jhansi_rani_block",
+      "category": "Campus",
+      "position": [
+        557,
+        1.5,
+        -195
+      ]
+    },
+    {
+      "name": "Women's Indoor Sports",
+      "id": "women_s_indoor_sports",
+      "category": "Campus",
+      "position": [
+        483,
+        1.5,
+        -161.5
+      ]
+    },
+    {
+      "name": "Hostel Courts & Pool",
+      "id": "hostel_courts_pool",
+      "category": "Campus",
+      "position": [
+        564,
+        1.5,
+        -152
+      ]
+    },
+    {
+      "name": "Ida Scudder (Oriana Haven)",
+      "id": "ida_scudder_oriana_haven_",
+      "category": "Campus",
+      "position": [
+        633,
+        1.5,
+        -193
+      ]
+    },
+    {
+      "name": "Suu Kyi (Aurora Hall)",
+      "id": "suu_kyi_aurora_hall_",
+      "category": "Campus",
+      "position": [
+        716,
+        1.5,
+        -193
+      ]
+    },
+    {
+      "name": "SJT (Silver Jubilee Tower)",
+      "id": "sjt_silver_jubilee_tower_",
+      "category": "Campus",
+      "position": [
+        860,
+        1.5,
+        -172
+      ]
+    },
+    {
+      "name": "SJT Ground",
+      "id": "sjt_ground",
+      "category": "Campus",
+      "position": [
+        834,
+        1.5,
+        -84
+      ]
+    },
+    {
+      "name": "SJT Annex",
+      "id": "sjt_annex",
+      "category": "Campus",
+      "position": [
+        796,
+        1.5,
+        -148
+      ]
+    },
+    {
+      "name": "SJT Foodys",
+      "id": "sjt_foodys",
+      "category": "Campus",
+      "position": [
+        920,
+        1.5,
+        -162
+      ]
+    },
+    {
+      "name": "Domino's",
+      "id": "domino_s",
+      "category": "Campus",
+      "position": [
+        785,
+        1.5,
+        -204
+      ]
+    },
+    {
+      "name": "Lassi House",
+      "id": "lassi_house",
+      "category": "Campus",
+      "position": [
+        794,
+        1.5,
+        -214.2
+      ]
+    },
+    {
+      "name": "Nescafé",
+      "id": "nescaf_",
+      "category": "Campus",
+      "position": [
+        770,
+        1.5,
+        -214.5
+      ]
+    }
+  ]
+}

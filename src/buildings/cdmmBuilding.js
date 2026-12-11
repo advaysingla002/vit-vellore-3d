@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { createBrickPaverTexture, createSignTexture } from '../core/textures.js';
 import { createDoubleDoorGate } from '../core/doors.js';
+import { createDetailedWindowBatch } from '../core/architectureHelpers.js';
 
 /**
  * Builds the CDMM Building (Centre for Disaster Mitigation and Management)
@@ -45,14 +46,18 @@ export function buildCDMMBuilding(collisionManager) {
     group.add(turret);
   });
 
-  // 3 Horizontal Dark-Glass Window Bands (Front & Back)
-  [2.4, 6.2, 10.0].forEach((wy) => {
-    const frontGlass = new THREE.Mesh(new THREE.BoxGeometry(width - 3.0, 1.9, 0.2), glassMat);
-    frontGlass.position.set(cx, wy, cz + depth / 2 + 0.04);
-    const backGlass = frontGlass.clone();
-    backGlass.position.z = cz - depth / 2 - 0.04;
-    group.add(frontGlass, backGlass);
+  // 3 Floors of 3D Recessed Architectural Windows (Front & Back)
+  const cdmmWins = [];
+  [2.4, 6.2, 10.0].forEach((wy, flIdx) => {
+    for (let wx = cx - 14.5; wx <= cx + 14.5; wx += 3.2) {
+      if (!(flIdx === 0 && Math.abs(wx - cx) < 3.4)) {
+        cdmmWins.push({ x: wx, y: wy, z: cz + depth / 2 + 0.01, ry: 0, w: 2.1, h: 1.8 });
+      }
+      cdmmWins.push({ x: wx, y: wy, z: cz - depth / 2 - 0.01, ry: Math.PI, w: 2.1, h: 1.8 });
+    }
   });
+  createDetailedWindowBatch(group, cdmmWins, 0xcbc4b5);
+  void glassMat;
 
   // Vertical Pilasters
   for (let p = -5; p <= 5; p++) {
@@ -93,23 +98,43 @@ export function buildCDMMBuilding(collisionManager) {
   sign.position.set(cx, 3.82, cz + depth / 2 + 3.62);
   group.add(sign);
 
-  // Red-brick walkway connecting CDMM entrance to Chandra Avenue (x = -64)
-  const brickTex = createBrickPaverTexture(5, 2);
-  const walkway = new THREE.Mesh(
-    new THREE.PlaneGeometry(14, 3.6),
-    new THREE.MeshStandardMaterial({ map: brickTex, roughness: 0.85 })
-  );
+  // Red-brick walkway connecting CDMM entrance directly to Chandra Avenue (x = -68)
+  const brickTex = createBrickPaverTexture(8, 2);
+  const brickMat = new THREE.MeshStandardMaterial({ map: brickTex, roughness: 0.85 });
+  const walkway = new THREE.Mesh(new THREE.PlaneGeometry(28, 3.8), brickMat);
   walkway.rotation.x = -Math.PI / 2;
-  walkway.position.set(cx + 19, 0.024, cz + depth / 2 + 3.5);
+  walkway.position.set(-82, 0.024, cz + depth / 2 + 3.5);
   walkway.receiveShadow = true;
-  group.add(walkway);
+  const doorApron = new THREE.Mesh(new THREE.PlaneGeometry(10, 3.8), brickMat);
+  doorApron.rotation.x = -Math.PI / 2;
+  doorApron.position.set(cx, 0.024, cz + depth / 2 + 1.8);
+  doorApron.receiveShadow = true;
+  group.add(walkway, doorApron);
 
   // Green "CAR PARK" & "KING ROAD" Street Signs at Chandra Avenue corner
   _addStreetSign(group, -69.5, -5.5, ['CAR', 'PARK'], '#15803d');
   _addStreetSign(group, -67.0, -7.2, ['KING ROAD'], '#15803d');
 
+  // Interactive CDMM Entrance Pad
+  const cdmmPad = new THREE.Mesh(
+    new THREE.RingGeometry(1.0, 1.4, 24),
+    new THREE.MeshBasicMaterial({ color: 0x38bdf8, side: THREE.DoubleSide })
+  );
+  cdmmPad.rotation.x = -Math.PI / 2;
+  cdmmPad.position.set(cx, 0.04, cz + depth / 2 + 2.2);
+  group.add(cdmmPad);
+
   return {
     group,
+    cdmmTrigger: {
+      id: 'cdmm-enter',
+      position: new THREE.Vector3(cx, 0, cz + depth / 2 + 2.2),
+      radius: 3.0,
+      label: 'Enter CDMM Building (Disaster Research & Labs)',
+      action: 'enter-interior',
+      targetInterior: 'cdmmBlock',
+      returnSpawn: new THREE.Vector3(cx, 0, cz + depth / 2 + 4.8),
+    },
     landmark: {
       name: 'CDMM Building',
       x: cx,

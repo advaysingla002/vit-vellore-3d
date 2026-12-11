@@ -1,0 +1,85 @@
+[gd_scene load_steps=14 format=3]
+
+[ext_resource type="Script" path="res://scripts/MainCampus.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/CampusBuilder.gd" id="2_builder"]
+[ext_resource type="PackedScene" path="res://scenes/Player.tscn" id="3_player_scene"]
+[ext_resource type="Script" path="res://scripts/VehicleSpawner.gd" id="4_vspawn"]
+[ext_resource type="Script" path="res://scripts/CampusNPC.gd" id="5_npc"]
+[ext_resource type="PackedScene" path="res://scenes/HUD.tscn" id="6_hud"]
+[ext_resource type="Script" path="res://scripts/WeatherController.gd" id="7_weather"]
+[ext_resource type="Script" path="res://scripts/InteriorManager.gd" id="8_interior"]
+[ext_resource type="Shader" path="res://shaders/vit_sky.gdshader" id="9_vit_sky"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vit_sky"]
+shader = ExtResource("9_vit_sky")
+
+[sub_resource type="Sky" id="Sky_vit"]
+sky_material = SubResource("ShaderMaterial_vit_sky")
+radiance_size = 2
+
+[sub_resource type="Environment" id="Environment_vit"]
+background_mode = 2
+sky = SubResource("Sky_vit")
+tonemap_mode = 3
+ambient_light_source = 2
+ambient_light_sky_contribution = 0.85
+ambient_light_energy = 1.15
+reflected_light_source = 2
+ssao_enabled = true
+ssao_intensity = 0.72
+sdfgi_enabled = true
+sdfgi_energy = 1.25
+glow_enabled = true
+glow_intensity = 0.18
+glow_bloom = 0.0
+glow_hdr_threshold = 1.8
+fog_enabled = false
+volumetric_fog_enabled = false
+fog_aerial_perspective = 0.0
+
+[node name="MainCampus" type="Node3D"]
+script = ExtResource("1_main")
+
+[node name="CampusBuilder" type="Node3D" parent="."]
+script = ExtResource("2_builder")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="CampusBuilder"]
+environment = SubResource("Environment_vit")
+
+[node name="SunLight" type="DirectionalLight3D" parent="CampusBuilder"]
+transform = Transform3D(0.866025, -0.353553, 0.353553, 0, 0.707107, 0.707107, -0.5, -0.612372, 0.612372, 0, 60, 0)
+shadow_enabled = true
+
+[node name="MoonLight" type="DirectionalLight3D" parent="CampusBuilder"]
+visible = false
+light_color = Color(0.45, 0.74, 1, 1)
+light_energy = 0.45
+shadow_enabled = true
+directional_shadow_mode = 1
+directional_shadow_max_distance = 180.0
+shadow_bias = 0.04
+
+[node name="FillLight" type="DirectionalLight3D" parent="CampusBuilder"]
+transform = Transform3D(-0.743145, 0.37388, -0.55487, 0, 0.829038, 0.559193, 0.669131, 0.415561, -0.616117, 0, 50, 0)
+light_color = Color(0.82, 0.9, 1, 1)
+light_energy = 0.45
+shadow_enabled = false
+
+[node name="CampusGeometry" type="Node3D" parent="CampusBuilder"]
+
+[node name="WeatherController" type="Node3D" parent="."]
+script = ExtResource("7_weather")
+
+[node name="InteriorManager" type="Node3D" parent="."]
+script = ExtResource("8_interior")
+
+[node name="Player" parent="." instance=ExtResource("3_player_scene")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 50)
+
+[node name="VehicleSpawner" type="Node3D" parent="."]
+script = ExtResource("4_vspawn")
+
+[node name="CampusNPCPopulation" type="Node3D" parent="."]
+script = ExtResource("5_npc")
+
+[node name="HUD" parent="." instance=ExtResource("6_hud")]

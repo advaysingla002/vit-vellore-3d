@@ -28,9 +28,7 @@ canvas {
 }
 
 .hud-card {
-  background: rgba(12, 20, 34, 0.72);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background: rgba(11, 18, 32, 0.86);
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 12px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
@@ -43,7 +41,42 @@ canvas {
   padding: 10px 16px;
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 3px;
+}
+
+.zone-top-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#fps-readout {
+  font-size: 10px;
+  font-weight: 800;
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.15);
+  border: 1px solid rgba(74, 222, 128, 0.28);
+  padding: 1px 6px;
+  border-radius: 99px;
+  letter-spacing: 0.4px;
+}
+
+#quality-btn {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 99px;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+#quality-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
 }
 
 #zone-badge .zone-label {
@@ -162,33 +195,393 @@ canvas {
   position: absolute;
   bottom: 18px;
   right: 18px;
-  padding: 10px 18px;
+  padding: 12px 18px;
   display: none;
-  align-items: baseline;
-  gap: 10px;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 240px;
 }
 
 #speedometer.visible {
   display: flex;
 }
 
+.speed-top-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
 #speed-val {
-  font-size: 28px;
+  font-size: 30px;
   font-weight: 800;
   color: #facc15;
+  line-height: 1;
 }
 
 #speed-gear {
   font-size: 14px;
   font-weight: 800;
   color: #38bdf8;
-  padding: 2px 7px;
+  padding: 2px 8px;
   border-radius: 5px;
   background: rgba(56, 189, 248, 0.16);
 }
 
 #speed-name {
   font-size: 12px;
+  color: #e2e8f0;
+  font-weight: 700;
+}
+
+.rpm-track {
+  width: 100%;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+#rpm-fill {
+  height: 100%;
+  width: 18%;
+  background: linear-gradient(90deg, #38bdf8, #facc15, #ef4444);
+  transition: width 0.06s linear;
+}
+
+.veh-status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+.veh-ind {
+  opacity: 0.3;
+  color: #22c55e;
+  transition: opacity 0.1s;
+}
+
+.veh-ind.on {
+  opacity: 1;
+}
+
+.veh-pill {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.08);
   color: #cbd5e1;
+}
+
+.veh-pill.active {
+  background: rgba(250, 204, 21, 0.22);
+  color: #fde047;
+}
+
+#garage-btn {
+  position: absolute;
+  top: 18px;
+  right: 208px;
+  padding: 8px 13px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #f8fafc;
+  cursor: pointer;
+  pointer-events: auto;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  transition: background 0.16s ease;
+}
+
+#garage-btn:hover {
+  background: rgba(245, 185, 66, 0.25);
+}
+
+#garage-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(6, 11, 20, 0.72);
+  backdrop-filter: blur(8px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+  z-index: 40;
+}
+
+#garage-modal.open {
+  display: flex;
+}
+
+.garage-panel {
+  width: min(860px, 94vw);
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 14px;
+}
+
+.garage-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.garage-header h2 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #facc15;
+}
+
+.garage-close {
+  background: rgba(255, 255, 255, 0.12);
+  border: none;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.garage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 10px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.garage-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.garage-card .g-cat {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #7cc4ff;
+  font-weight: 700;
+}
+
+.garage-card .g-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.garage-card .g-spec {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.garage-swatches {
+  display: flex;
+  gap: 5px;
+  margin: 2px 0;
+}
+
+.g-swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  cursor: pointer;
+}
+
+.g-swatch.selected {
+  border-color: #facc15;
+  transform: scale(1.15);
+}
+
+.g-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.g-btn {
+  flex: 1;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.g-btn.spawn {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+
+.g-btn.drive {
+  background: #f5b942;
+  color: #111827;
+}
+
+#campus-toast {
+  position: absolute;
+  top: 76px;
+  left: 50%;
+  transform: translateX(-50%) translateY(-8px);
+  padding: 10px 18px;
+  font-size: 13px;
   font-weight: 600;
+  color: #f8fafc;
+  max-width: min(560px, 88vw);
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.22s ease, transform 0.22s ease;
+  border-left: 3px solid #f5b942;
+}
+
+#campus-toast.visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+#weather-time {
+  font-size: 11px;
+  color: #93c5fd;
+  font-weight: 700;
+  padding: 0 8px;
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+#water-lab-btn {
+  position: absolute;
+  top: 56px;
+  right: 208px;
+  padding: 8px 13px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #7dd3fc;
+  cursor: pointer;
+  pointer-events: auto;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+#water-lab-panel {
+  position: absolute;
+  top: 96px;
+  right: 208px;
+  width: 280px;
+  padding: 12px 14px;
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: auto;
+  z-index: 30;
+}
+
+#water-lab-panel.open {
+  display: flex;
+}
+
+.wl-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 800;
+  color: #7dd3fc;
+}
+
+.wl-presets {
+  display: flex;
+  gap: 4px;
+}
+
+.wl-preset-btn {
+  flex: 1;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 6px;
+  font-size: 10px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.1);
+  color: #e2e8f0;
+  cursor: pointer;
+}
+
+.wl-preset-btn.active {
+  background: #38bdf8;
+  color: #082f49;
+}
+
+.wl-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 10px;
+  color: #cbd5e1;
+}
+
+.wl-row-top {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+}
+
+.wl-slider {
+  width: 100%;
+  accent-color: #38bdf8;
+  cursor: pointer;
+}
+
+#weather-bar {
+  position: absolute;
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 5px;
+  display: flex;
+  gap: 4px;
+  pointer-events: auto;
+}
+
+.weather-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #cbd5e1;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+
+.weather-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.weather-btn.active {
+  background: #f5b942;
+  color: #0f172a;
+}
+
+@media (max-width: 1240px) {
+  #weather-bar {
+    top: 78px;
+    left: 18px;
+    transform: none;
+    flex-wrap: wrap;
+    max-width: calc(100vw - 240px);
+  }
 }

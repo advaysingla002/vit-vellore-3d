@@ -1,0 +1,7126 @@
+{
+  "exportedAt": "2026-12-06T17:34:35.303Z",
+  "totalInteriors": 40,
+  "totalExteriorTriggers": 41,
+  "interiors": {
+    "mhABlock": {
+      "id": "mhABlock",
+      "file": "res://assets/models/interiors/mhABlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4952692,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhABlock-exit",
+        "label": "Exit MH A Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhABlock-lift-f0",
+          "label": "MH A Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhABlock-lift-f1",
+          "label": "MH A Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhABlock-lift-f2",
+          "label": "MH A Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhABlock-lift-f3",
+          "label": "MH A Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhCBlock": {
+      "id": "mhCBlock",
+      "file": "res://assets/models/interiors/mhCBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4952176,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhCBlock-exit",
+        "label": "Exit MH C Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhCBlock-lift-f0",
+          "label": "MH C Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhCBlock-lift-f1",
+          "label": "MH C Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhCBlock-lift-f2",
+          "label": "MH C Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhCBlock-lift-f3",
+          "label": "MH C Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhHBlock": {
+      "id": "mhHBlock",
+      "file": "res://assets/models/interiors/mhHBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4944504,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhHBlock-exit",
+        "label": "Exit MH H Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhHBlock-lift-f0",
+          "label": "MH H Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhHBlock-lift-f1",
+          "label": "MH H Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhHBlock-lift-f2",
+          "label": "MH H Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhHBlock-lift-f3",
+          "label": "MH H Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhJBlock": {
+      "id": "mhJBlock",
+      "file": "res://assets/models/interiors/mhJBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4946536,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhJBlock-exit",
+        "label": "Exit MH J Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhJBlock-lift-f0",
+          "label": "MH J Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhJBlock-lift-f1",
+          "label": "MH J Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhJBlock-lift-f2",
+          "label": "MH J Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhJBlock-lift-f3",
+          "label": "MH J Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhDBlock": {
+      "id": "mhDBlock",
+      "file": "res://assets/models/interiors/mhDBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4950336,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhDBlock-exit",
+        "label": "Exit MH D Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhDBlock-lift-f0",
+          "label": "MH D Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhDBlock-lift-f1",
+          "label": "MH D Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhDBlock-lift-f2",
+          "label": "MH D Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhDBlock-lift-f3",
+          "label": "MH D Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhDAnnex": {
+      "id": "mhDAnnex",
+      "file": "res://assets/models/interiors/mhDAnnex.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4957652,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhDAnnex-exit",
+        "label": "Exit MH D Annex",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhDAnnex-lift-f0",
+          "label": "MH D Annex Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhDAnnex-lift-f1",
+          "label": "MH D Annex Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhDAnnex-lift-f2",
+          "label": "MH D Annex Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhDAnnex-lift-f3",
+          "label": "MH D Annex Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhEBlock": {
+      "id": "mhEBlock",
+      "file": "res://assets/models/interiors/mhEBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4945068,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhEBlock-exit",
+        "label": "Exit MH E Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhEBlock-lift-f0",
+          "label": "MH E Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhEBlock-lift-f1",
+          "label": "MH E Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhEBlock-lift-f2",
+          "label": "MH E Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhEBlock-lift-f3",
+          "label": "MH E Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhGBlock": {
+      "id": "mhGBlock",
+      "file": "res://assets/models/interiors/mhGBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4951968,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhGBlock-exit",
+        "label": "Exit MH G Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhGBlock-lift-f0",
+          "label": "MH G Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhGBlock-lift-f1",
+          "label": "MH G Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhGBlock-lift-f2",
+          "label": "MH G Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhGBlock-lift-f3",
+          "label": "MH G Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "indoorStadium": {
+      "id": "indoorStadium",
+      "file": "res://assets/models/interiors/indoorStadium.glb",
+      "meshes": 801,
+      "triangles": 23522,
+      "bytes": 2828276,
+      "spawnPoint": [
+        0,
+        0,
+        14.8
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "stadium-exit",
+        "label": "Exit VIT Indoor Stadium",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          17
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "stadium-lift-f1",
+          "label": "Indoor Stadium Lift (Floor 1 -> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -1.8,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -1.2,
+            4.6,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "stadium-lift-f2",
+          "label": "Indoor Stadium Lift (Floor 2 -> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -1.8,
+            4.6,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -1.2,
+            9.2,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "stadium-lift-f3",
+          "label": "Indoor Stadium Lift (Floor 3 -> Floor 4)",
+          "action": "use-lift",
+          "position": [
+            -1.8,
+            9.2,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -1.2,
+            13.8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "stadium-lift-f4",
+          "label": "Indoor Stadium Lift (Floor 4 -> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -1.8,
+            13.8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -1.2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhFBlock": {
+      "id": "mhFBlock",
+      "file": "res://assets/models/interiors/mhFBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4945044,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhFBlock-exit",
+        "label": "Exit MH F Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhFBlock-lift-f0",
+          "label": "MH F Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhFBlock-lift-f1",
+          "label": "MH F Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhFBlock-lift-f2",
+          "label": "MH F Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhFBlock-lift-f3",
+          "label": "MH F Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhBBlock": {
+      "id": "mhBBlock",
+      "file": "res://assets/models/interiors/mhBBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4945560,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhBBlock-exit",
+        "label": "Exit MH B Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhBBlock-lift-f0",
+          "label": "MH B Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhBBlock-lift-f1",
+          "label": "MH B Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhBBlock-lift-f2",
+          "label": "MH B Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhBBlock-lift-f3",
+          "label": "MH B Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhBAnnex": {
+      "id": "mhBAnnex",
+      "file": "res://assets/models/interiors/mhBAnnex.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4956792,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhBAnnex-exit",
+        "label": "Exit MH B Annexe",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhBAnnex-lift-f0",
+          "label": "MH B Annexe Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhBAnnex-lift-f1",
+          "label": "MH B Annexe Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhBAnnex-lift-f2",
+          "label": "MH B Annexe Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhBAnnex-lift-f3",
+          "label": "MH B Annexe Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhKBlock": {
+      "id": "mhKBlock",
+      "file": "res://assets/models/interiors/mhKBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4951952,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhKBlock-exit",
+        "label": "Exit MH K Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhKBlock-lift-f0",
+          "label": "MH K Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhKBlock-lift-f1",
+          "label": "MH K Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhKBlock-lift-f2",
+          "label": "MH K Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhKBlock-lift-f3",
+          "label": "MH K Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhLBlock": {
+      "id": "mhLBlock",
+      "file": "res://assets/models/interiors/mhLBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4944356,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhLBlock-exit",
+        "label": "Exit MH L Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhLBlock-lift-f0",
+          "label": "MH L Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhLBlock-lift-f1",
+          "label": "MH L Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhLBlock-lift-f2",
+          "label": "MH L Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhLBlock-lift-f3",
+          "label": "MH L Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhMBlock": {
+      "id": "mhMBlock",
+      "file": "res://assets/models/interiors/mhMBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4950072,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhMBlock-exit",
+        "label": "Exit MH M Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhMBlock-lift-f0",
+          "label": "MH M Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhMBlock-lift-f1",
+          "label": "MH M Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhMBlock-lift-f2",
+          "label": "MH M Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhMBlock-lift-f3",
+          "label": "MH M Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhMAnnex": {
+      "id": "mhMAnnex",
+      "file": "res://assets/models/interiors/mhMAnnex.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4960404,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhMAnnex-exit",
+        "label": "Exit MH M Annex",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhMAnnex-lift-f0",
+          "label": "MH M Annex Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhMAnnex-lift-f1",
+          "label": "MH M Annex Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhMAnnex-lift-f2",
+          "label": "MH M Annex Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhMAnnex-lift-f3",
+          "label": "MH M Annex Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhRBlock": {
+      "id": "mhRBlock",
+      "file": "res://assets/models/interiors/mhRBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4949604,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhRBlock-exit",
+        "label": "Exit MH R Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhRBlock-lift-f0",
+          "label": "MH R Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhRBlock-lift-f1",
+          "label": "MH R Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhRBlock-lift-f2",
+          "label": "MH R Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhRBlock-lift-f3",
+          "label": "MH R Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhQBlock": {
+      "id": "mhQBlock",
+      "file": "res://assets/models/interiors/mhQBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4960212,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhQBlock-exit",
+        "label": "Exit MH Q Block (Dr. Ambedkar)",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhQBlock-lift-f0",
+          "label": "MH Q Block (Dr. Ambedkar) Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhQBlock-lift-f1",
+          "label": "MH Q Block (Dr. Ambedkar) Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhQBlock-lift-f2",
+          "label": "MH Q Block (Dr. Ambedkar) Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhQBlock-lift-f3",
+          "label": "MH Q Block (Dr. Ambedkar) Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhPBlock": {
+      "id": "mhPBlock",
+      "file": "res://assets/models/interiors/mhPBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4948476,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhPBlock-exit",
+        "label": "Exit MH P Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhPBlock-lift-f0",
+          "label": "MH P Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhPBlock-lift-f1",
+          "label": "MH P Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhPBlock-lift-f2",
+          "label": "MH P Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhPBlock-lift-f3",
+          "label": "MH P Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhNBlock": {
+      "id": "mhNBlock",
+      "file": "res://assets/models/interiors/mhNBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4949008,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhNBlock-exit",
+        "label": "Exit MH N Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhNBlock-lift-f0",
+          "label": "MH N Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhNBlock-lift-f1",
+          "label": "MH N Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhNBlock-lift-f2",
+          "label": "MH N Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhNBlock-lift-f3",
+          "label": "MH N Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhNAnnex": {
+      "id": "mhNAnnex",
+      "file": "res://assets/models/interiors/mhNAnnex.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4956220,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhNAnnex-exit",
+        "label": "Exit MH N Annex",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhNAnnex-lift-f0",
+          "label": "MH N Annex Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhNAnnex-lift-f1",
+          "label": "MH N Annex Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhNAnnex-lift-f2",
+          "label": "MH N Annex Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhNAnnex-lift-f3",
+          "label": "MH N Annex Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mhTBlock": {
+      "id": "mhTBlock",
+      "file": "res://assets/models/interiors/mhTBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4944128,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mhTBlock-exit",
+        "label": "Exit MH T Block",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mhTBlock-lift-f0",
+          "label": "MH T Block Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhTBlock-lift-f1",
+          "label": "MH T Block Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhTBlock-lift-f2",
+          "label": "MH T Block Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mhTBlock-lift-f3",
+          "label": "MH T Block Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "lhSBlock": {
+      "id": "lhSBlock",
+      "file": "res://assets/models/interiors/lhSBlock.glb",
+      "meshes": 1913,
+      "triangles": 38460,
+      "bytes": 4957996,
+      "spawnPoint": [
+        0,
+        0,
+        12.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "lhSBlock-exit",
+        "label": "Exit LH S Block (Ladies Hostel)",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "lhSBlock-lift-f0",
+          "label": "LH S Block (Ladies Hostel) Lift (-> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "lhSBlock-lift-f1",
+          "label": "LH S Block (Ladies Hostel) Lift (-> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "lhSBlock-lift-f2",
+          "label": "LH S Block (Ladies Hostel) Lift (-> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            12,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "lhSBlock-lift-f3",
+          "label": "LH S Block (Ladies Hostel) Lift (-> Ground (Mess))",
+          "action": "use-lift",
+          "position": [
+            -2.6,
+            12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "mgrBlock": {
+      "id": "mgrBlock",
+      "file": "res://assets/models/interiors/mgrBlock.glb",
+      "meshes": 3576,
+      "triangles": 62280,
+      "bytes": 10734256,
+      "spawnPoint": [
+        0,
+        0,
+        21
+      ],
+      "backSpawnPoint": [
+        0,
+        0,
+        -21
+      ],
+      "exitTrigger": {
+        "id": "mgr-exit",
+        "label": "Exit to Campus Plaza (King Road)",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          24.4
+        ],
+        "radius": 2.6,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": "front",
+        "returnSpawn": null
+      },
+      "backExitTrigger": {
+        "id": "mgr-back-exit",
+        "label": "Exit to Fleming Road Fountain",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          -24.4
+        ],
+        "radius": 2.6,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": "back",
+        "returnSpawn": null
+      },
+      "liftTriggers": [
+        {
+          "id": "mgr-lift-f1",
+          "label": "MGR Block Elevator: Floor 1 → Floor 2",
+          "action": "use-lift",
+          "position": [
+            -2,
+            0,
+            -9.6
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            4.4,
+            -7.8
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mgr-lift-f2",
+          "label": "MGR Block Elevator: Floor 2 → Floor 3",
+          "action": "use-lift",
+          "position": [
+            -2,
+            4.4,
+            -9.6
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            8.8,
+            -7.8
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mgr-lift-f3",
+          "label": "MGR Block Elevator: Floor 3 → Floor 4",
+          "action": "use-lift",
+          "position": [
+            -2,
+            8.8,
+            -9.6
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            13.2,
+            -7.8
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mgr-lift-f4",
+          "label": "MGR Block Elevator: Floor 4 → Floor 1",
+          "action": "use-lift",
+          "position": [
+            -2,
+            13.2,
+            -9.6
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -2,
+            0,
+            -7.8
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "library": {
+      "id": "library",
+      "file": "res://assets/models/interiors/library.glb",
+      "meshes": 1371,
+      "triangles": 76238,
+      "bytes": 8173900,
+      "spawnPoint": [
+        0,
+        0,
+        13.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "library-exit",
+        "label": "Exit to Library Garden",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          15
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "lib-lift-f0",
+          "label": "Library Elevator: Floor 0 → Floor 1",
+          "action": "use-lift",
+          "position": [
+            -14.4,
+            0,
+            14.5
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -14.4,
+            4.2,
+            12.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "lib-lift-f1",
+          "label": "Library Elevator: Floor 1 → Floor 2",
+          "action": "use-lift",
+          "position": [
+            -14.4,
+            4.2,
+            14.5
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -14.4,
+            8.4,
+            12.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "lib-lift-f2",
+          "label": "Library Elevator: Floor 2 → Floor 3",
+          "action": "use-lift",
+          "position": [
+            -14.4,
+            8.4,
+            14.5
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -14.4,
+            12.6,
+            12.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "lib-lift-f3",
+          "label": "Library Elevator: Floor 3 → Floor 0",
+          "action": "use-lift",
+          "position": [
+            -14.4,
+            12.6,
+            14.5
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -14.4,
+            0,
+            12.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": [
+        {
+          "pos": [
+            -9,
+            3.7,
+            -7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            9,
+            3.7,
+            -7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            -9,
+            3.7,
+            7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            9,
+            3.7,
+            7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            -9,
+            7.9,
+            -7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            9,
+            7.9,
+            -7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            -9,
+            7.9,
+            7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            9,
+            7.9,
+            7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            -9,
+            12.1,
+            -7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            9,
+            12.1,
+            -7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            -9,
+            12.1,
+            7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            9,
+            12.1,
+            7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            -9,
+            16.3,
+            -7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            9,
+            16.3,
+            -7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            -9,
+            16.3,
+            7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            9,
+            16.3,
+            7
+          ],
+          "color": "#fffcf5",
+          "distance": 24,
+          "intensity": 22
+        }
+      ]
+    },
+    "smvBlock": {
+      "id": "smvBlock",
+      "file": "res://assets/models/interiors/smvBlock.glb",
+      "meshes": 1359,
+      "triangles": 30280,
+      "bytes": 6353032,
+      "spawnPoint": [
+        0,
+        0,
+        25
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "smv-exit",
+        "label": "Exit to King Road",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          28.4
+        ],
+        "radius": 2.6,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "smv-lift-f1",
+          "label": "Take Lift to Floor 2",
+          "action": "use-lift",
+          "position": [
+            0,
+            0,
+            -10.2
+          ],
+          "radius": 2.3,
+          "targetPos": [
+            0,
+            4.2,
+            -9.8
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "smv-lift-f2",
+          "label": "Take Lift to Floor 3",
+          "action": "use-lift",
+          "position": [
+            0,
+            4.2,
+            -10.2
+          ],
+          "radius": 2.3,
+          "targetPos": [
+            0,
+            8.4,
+            -9.8
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "smv-lift-f3",
+          "label": "Take Lift to Floor 1",
+          "action": "use-lift",
+          "position": [
+            0,
+            8.4,
+            -10.2
+          ],
+          "radius": 2.3,
+          "targetPos": [
+            0,
+            0,
+            -9.8
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "annaAuditorium": {
+      "id": "annaAuditorium",
+      "file": "res://assets/models/interiors/annaAuditorium.glb",
+      "meshes": 175,
+      "triangles": 63956,
+      "bytes": 4662164,
+      "spawnPoint": [
+        22.5,
+        0,
+        -17.5
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "anna-exit",
+        "label": "Exit to Fleming Road",
+        "action": "exit-interior",
+        "position": [
+          25.2,
+          0,
+          -17.5
+        ],
+        "radius": 2.8,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [],
+      "lights": [
+        {
+          "pos": [
+            -12,
+            10.5,
+            -16
+          ],
+          "color": "#fffaf0",
+          "distance": 34,
+          "intensity": 32
+        },
+        {
+          "pos": [
+            12,
+            10.5,
+            -16
+          ],
+          "color": "#fffaf0",
+          "distance": 34,
+          "intensity": 32
+        },
+        {
+          "pos": [
+            -12,
+            10.5,
+            6
+          ],
+          "color": "#fffaf0",
+          "distance": 34,
+          "intensity": 32
+        },
+        {
+          "pos": [
+            12,
+            10.5,
+            6
+          ],
+          "color": "#fffaf0",
+          "distance": 34,
+          "intensity": 32
+        },
+        {
+          "pos": [
+            -12,
+            10.5,
+            22
+          ],
+          "color": "#fffaf0",
+          "distance": 34,
+          "intensity": 32
+        },
+        {
+          "pos": [
+            12,
+            10.5,
+            22
+          ],
+          "color": "#fffaf0",
+          "distance": 34,
+          "intensity": 32
+        }
+      ]
+    },
+    "gdnBlock": {
+      "id": "gdnBlock",
+      "file": "res://assets/models/interiors/gdnBlock.glb",
+      "meshes": 572,
+      "triangles": 12368,
+      "bytes": 3887684,
+      "spawnPoint": [
+        22.2,
+        0,
+        0
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "gdn-exit",
+        "label": "Exit to Chandra Avenue",
+        "action": "exit-interior",
+        "position": [
+          25.2,
+          0,
+          0
+        ],
+        "radius": 2.6,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": "gdn",
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "gdn-lift-f1",
+          "label": "GDN Elevator: Floor 1 → Floor 2",
+          "action": "use-lift",
+          "position": [
+            -17.4,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -17.4,
+            4.2,
+            2.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "gdn-lift-f2",
+          "label": "GDN Elevator: Floor 2 → Floor 3",
+          "action": "use-lift",
+          "position": [
+            -17.4,
+            4.2,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -17.4,
+            8.4,
+            2.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "gdn-lift-f3",
+          "label": "GDN Elevator: Floor 3 → Floor 1",
+          "action": "use-lift",
+          "position": [
+            -17.4,
+            8.4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -17.4,
+            0,
+            2.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "hospital": {
+      "id": "hospital",
+      "file": "res://assets/models/interiors/hospital.glb",
+      "meshes": 319,
+      "triangles": 26228,
+      "bytes": 2244364,
+      "spawnPoint": [
+        0,
+        0,
+        11.8
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "hospital-exit",
+        "label": "Exit VIT Health Centre to Campus",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          13.6
+        ],
+        "radius": 2.2,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": "hospital",
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [],
+      "lights": []
+    },
+    "girlsHostel": {
+      "id": "girlsHostel",
+      "file": "res://assets/models/interiors/girlsHostel.glb",
+      "meshes": 4675,
+      "triangles": 456390,
+      "bytes": 37057004,
+      "spawnPoint": [
+        0,
+        0,
+        -21.4
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "girls-hostel-exit",
+        "label": "Exit Girls Hostel to Campus",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          -23.2
+        ],
+        "radius": 2.4,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "hostel-lift-0",
+          "label": "Take Lift to Floor 2 (20 Rooms)",
+          "action": "use-lift",
+          "position": [
+            30.4,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            29.8,
+            4.2,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "hostel-lift-1",
+          "label": "Take Lift to Floor 3 (20 Rooms)",
+          "action": "use-lift",
+          "position": [
+            30.4,
+            4.2,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            29.8,
+            8.4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "hostel-lift-2",
+          "label": "Take Lift to Ground (Veg & Non-Veg Mess)",
+          "action": "use-lift",
+          "position": [
+            30.4,
+            8.4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            29.8,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": [
+        {
+          "pos": [
+            -16,
+            3.6,
+            0
+          ],
+          "color": "#fff3de",
+          "distance": 34,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            16,
+            3.6,
+            0
+          ],
+          "color": "#fff3de",
+          "distance": 34,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -16,
+            7.8,
+            0
+          ],
+          "color": "#fff3de",
+          "distance": 34,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            16,
+            7.8,
+            0
+          ],
+          "color": "#fff3de",
+          "distance": 34,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -16,
+            12,
+            0
+          ],
+          "color": "#fff3de",
+          "distance": 34,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            16,
+            12,
+            0
+          ],
+          "color": "#fff3de",
+          "distance": 34,
+          "intensity": 18
+        }
+      ]
+    },
+    "technologyTower": {
+      "id": "technologyTower",
+      "file": "res://assets/models/interiors/technologyTower.glb",
+      "meshes": 11610,
+      "triangles": 1221592,
+      "bytes": 84991180,
+      "spawnPoint": [
+        0,
+        0,
+        5.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "tt-exit",
+        "label": "Exit Technology Tower to Campus",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          23.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "tt-lift-0",
+          "label": "Take Lift to Floor 2",
+          "action": "use-lift",
+          "position": [
+            50.2,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            49.5,
+            4.2,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "tt-lift-1",
+          "label": "Take Lift to Floor 3",
+          "action": "use-lift",
+          "position": [
+            50.2,
+            4.2,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            49.5,
+            8.4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "tt-lift-2",
+          "label": "Take Lift to Floor 4",
+          "action": "use-lift",
+          "position": [
+            50.2,
+            8.4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            49.5,
+            12.6,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "tt-lift-3",
+          "label": "Take Lift to Floor 5",
+          "action": "use-lift",
+          "position": [
+            50.2,
+            12.6,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            49.5,
+            16.8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "tt-lift-4",
+          "label": "Take Lift to Floor 6",
+          "action": "use-lift",
+          "position": [
+            50.2,
+            16.8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            49.5,
+            21,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "tt-lift-5",
+          "label": "Take Lift to Floor 7 (5 Computer Labs)",
+          "action": "use-lift",
+          "position": [
+            50.2,
+            21,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            49.5,
+            25.2,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "tt-lift-6",
+          "label": "Take Lift to Floor 8 (2 Auditoriums)",
+          "action": "use-lift",
+          "position": [
+            50.2,
+            25.2,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            49.5,
+            29.4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "tt-lift-7",
+          "label": "Take Lift to Floor 1",
+          "action": "use-lift",
+          "position": [
+            50.2,
+            29.4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            49.5,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": [
+        {
+          "pos": [
+            -28,
+            3.65,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            3.65,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            26,
+            3.65,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -49.9,
+            3.65,
+            -5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -49.9,
+            3.65,
+            5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            3.65,
+            -6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            3.65,
+            6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -1.5,
+            3.7,
+            17
+          ],
+          "color": "#fff5e4",
+          "distance": 26,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            -28,
+            7.85,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            7.85,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            26,
+            7.85,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -49.9,
+            7.85,
+            -5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -49.9,
+            7.85,
+            5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            7.85,
+            -6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            7.85,
+            6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -28,
+            12.05,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            12.05,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            26,
+            12.05,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -49.9,
+            12.05,
+            -5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -49.9,
+            12.05,
+            5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            12.05,
+            -6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            12.05,
+            6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -28,
+            16.25,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            16.25,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            26,
+            16.25,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -49.9,
+            16.25,
+            -5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -49.9,
+            16.25,
+            5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            16.25,
+            -6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            16.25,
+            6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -28,
+            20.45,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            20.45,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            26,
+            20.45,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -49.9,
+            20.45,
+            -5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -49.9,
+            20.45,
+            5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            20.45,
+            -6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            20.45,
+            6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -28,
+            24.65,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            24.65,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            26,
+            24.65,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -49.9,
+            24.65,
+            -5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -49.9,
+            24.65,
+            5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            24.65,
+            -6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            24.65,
+            6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -28,
+            28.85,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            28.85,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            26,
+            28.85,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -49.9,
+            28.85,
+            -5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -49.9,
+            28.85,
+            5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            28.85,
+            -6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            28.85,
+            6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -28,
+            33.05,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            33.05,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            26,
+            33.05,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -49.9,
+            33.05,
+            -5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            -49.9,
+            33.05,
+            5.2
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            33.05,
+            -6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        },
+        {
+          "pos": [
+            49.7,
+            33.05,
+            6.05
+          ],
+          "color": "#f8fafc",
+          "distance": 16,
+          "intensity": 12
+        }
+      ]
+    },
+    "silverJubileeTower": {
+      "id": "silverJubileeTower",
+      "file": "res://assets/models/interiors/silverJubileeTower.glb",
+      "meshes": 1052,
+      "triangles": 28460,
+      "bytes": 3653464,
+      "spawnPoint": [
+        0,
+        0,
+        12
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "sjt-exit",
+        "label": "Exit Silver Jubilee Tower (SJT)",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "sjt-lift-f1",
+          "label": "SJT Lift (Floor 1 -> Floor 2)",
+          "action": "use-lift",
+          "position": [
+            -4.2,
+            0,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -3.2,
+            4.2,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "sjt-lift-f2",
+          "label": "SJT Lift (Floor 2 -> Floor 3)",
+          "action": "use-lift",
+          "position": [
+            -4.2,
+            4.2,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -3.2,
+            8.4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "sjt-lift-f3",
+          "label": "SJT Lift (Floor 3 -> Floor 4)",
+          "action": "use-lift",
+          "position": [
+            -4.2,
+            8.4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -3.2,
+            12.6,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "sjt-lift-f4",
+          "label": "SJT Lift (Floor 4 -> Floor 5)",
+          "action": "use-lift",
+          "position": [
+            -4.2,
+            12.6,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -3.2,
+            16.8,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "sjt-lift-f5",
+          "label": "SJT Lift (Floor 5 -> Floor 6)",
+          "action": "use-lift",
+          "position": [
+            -4.2,
+            16.8,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -3.2,
+            21,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "sjt-lift-f6",
+          "label": "SJT Lift (Floor 6 -> Floor 7)",
+          "action": "use-lift",
+          "position": [
+            -4.2,
+            21,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -3.2,
+            25.2,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "sjt-lift-f7",
+          "label": "SJT Lift (Floor 7 -> Floor 8)",
+          "action": "use-lift",
+          "position": [
+            -4.2,
+            25.2,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -3.2,
+            29.4,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "sjt-lift-f8",
+          "label": "SJT Lift (Floor 8 -> Floor 1)",
+          "action": "use-lift",
+          "position": [
+            -4.2,
+            29.4,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -3.2,
+            0,
+            0
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": []
+    },
+    "ttAnnexe": {
+      "id": "ttAnnexe",
+      "file": "res://assets/models/interiors/ttAnnexe.glb",
+      "meshes": 31,
+      "triangles": 320,
+      "bytes": 80796,
+      "spawnPoint": [
+        0,
+        0,
+        9.4
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "tt-annexe-exit",
+        "label": "Exit TT Annexe to Campus",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          11.2
+        ],
+        "radius": 2.2,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [],
+      "lights": [
+        {
+          "pos": [
+            0,
+            3.8,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 22,
+          "intensity": 16
+        }
+      ]
+    },
+    "balajiBookStore": {
+      "id": "balajiBookStore",
+      "file": "res://assets/models/interiors/balajiBookStore.glb",
+      "meshes": 655,
+      "triangles": 28144,
+      "bytes": 3001192,
+      "spawnPoint": [
+        0,
+        0,
+        8.5
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "balaji-bookstore-exit",
+        "label": "Exit Balaji Book Stores",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          10.2
+        ],
+        "radius": 2.3,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [],
+      "lights": [
+        {
+          "pos": [
+            -7,
+            4.4,
+            -6
+          ],
+          "color": "#fff2dc",
+          "distance": 18,
+          "intensity": 16
+        },
+        {
+          "pos": [
+            7,
+            4.4,
+            -6
+          ],
+          "color": "#fff2dc",
+          "distance": 18,
+          "intensity": 16
+        },
+        {
+          "pos": [
+            -7,
+            4.4,
+            4
+          ],
+          "color": "#fff2dc",
+          "distance": 18,
+          "intensity": 16
+        },
+        {
+          "pos": [
+            7,
+            4.4,
+            4
+          ],
+          "color": "#fff2dc",
+          "distance": 18,
+          "intensity": 16
+        }
+      ]
+    },
+    "motherTeresaHostel": {
+      "id": "motherTeresaHostel",
+      "file": "res://assets/models/interiors/motherTeresaHostel.glb",
+      "meshes": 1948,
+      "triangles": 42410,
+      "bytes": 5070012,
+      "spawnPoint": [
+        0,
+        0.15,
+        19.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "mother-teresa-exit",
+        "label": "Exit Mother Teresa Block to Campus",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0.15,
+          21.2
+        ],
+        "radius": 2.4,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "mt-lift-0",
+          "label": "Mother Teresa Lift: Floor 1 → Floor 2",
+          "action": "use-lift",
+          "position": [
+            21.4,
+            0.12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            21.4,
+            4.35,
+            2.4
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mt-lift-1",
+          "label": "Mother Teresa Lift: Floor 2 → Floor 3",
+          "action": "use-lift",
+          "position": [
+            21.4,
+            4.32,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            21.4,
+            8.55,
+            2.4
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mt-lift-2",
+          "label": "Mother Teresa Lift: Floor 3 → Floor 4",
+          "action": "use-lift",
+          "position": [
+            21.4,
+            8.52,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            21.4,
+            12.75,
+            2.4
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mt-lift-3",
+          "label": "Mother Teresa Lift: Floor 4 → Floor 5",
+          "action": "use-lift",
+          "position": [
+            21.4,
+            12.72,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            21.4,
+            16.95,
+            2.4
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "mt-lift-4",
+          "label": "Mother Teresa Lift: Floor 5 → Floor 1",
+          "action": "use-lift",
+          "position": [
+            21.4,
+            16.92,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            21.4,
+            0.15,
+            2.4
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": [
+        {
+          "pos": [
+            -16,
+            3.6,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 32,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            14,
+            3.6,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 32,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -16,
+            7.8,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 32,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            14,
+            7.8,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 32,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -16,
+            12,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 32,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            14,
+            12,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 32,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -16,
+            16.2,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 32,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            14,
+            16.2,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 32,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -16,
+            20.4,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 32,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            14,
+            20.4,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 32,
+          "intensity": 18
+        }
+      ]
+    },
+    "womenSportsComplex": {
+      "id": "womenSportsComplex",
+      "file": "res://assets/models/interiors/womenSportsComplex.glb",
+      "meshes": 431,
+      "triangles": 31034,
+      "bytes": 2348840,
+      "spawnPoint": [
+        0,
+        0.15,
+        -11.4
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "women-sports-exit",
+        "label": "Exit VIT Women's Indoor Sports Complex",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0.15,
+          -13.2
+        ],
+        "radius": 2.4,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "ws-lift-0",
+          "label": "Sports Complex Lift: Floor 1 → Floor 2",
+          "action": "use-lift",
+          "position": [
+            19.6,
+            0.11,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            19.6,
+            4.54,
+            2.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "ws-lift-1",
+          "label": "Sports Complex Lift: Floor 2 → Floor 3",
+          "action": "use-lift",
+          "position": [
+            19.6,
+            4.51,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            19.6,
+            8.94,
+            2.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "ws-lift-2",
+          "label": "Sports Complex Lift: Floor 3 → Floor 4",
+          "action": "use-lift",
+          "position": [
+            19.6,
+            8.91,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            19.6,
+            13.34,
+            2.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "ws-lift-3",
+          "label": "Sports Complex Lift: Floor 4 → Floor 1",
+          "action": "use-lift",
+          "position": [
+            19.6,
+            13.31,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            19.6,
+            0.14,
+            2.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": [
+        {
+          "pos": [
+            -14,
+            3.8,
+            0
+          ],
+          "color": "#fffcf5",
+          "distance": 30,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            0,
+            3.8,
+            0
+          ],
+          "color": "#fffcf5",
+          "distance": 30,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            14,
+            3.8,
+            0
+          ],
+          "color": "#fffcf5",
+          "distance": 30,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            -14,
+            8.2,
+            0
+          ],
+          "color": "#fffcf5",
+          "distance": 30,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            0,
+            8.2,
+            0
+          ],
+          "color": "#fffcf5",
+          "distance": 30,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            14,
+            8.2,
+            0
+          ],
+          "color": "#fffcf5",
+          "distance": 30,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            -14,
+            12.6,
+            0
+          ],
+          "color": "#fffcf5",
+          "distance": 30,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            0,
+            12.6,
+            0
+          ],
+          "color": "#fffcf5",
+          "distance": 30,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            14,
+            12.6,
+            0
+          ],
+          "color": "#fffcf5",
+          "distance": 30,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            -14,
+            17,
+            0
+          ],
+          "color": "#fffcf5",
+          "distance": 30,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            0,
+            17,
+            0
+          ],
+          "color": "#fffcf5",
+          "distance": 30,
+          "intensity": 22
+        },
+        {
+          "pos": [
+            14,
+            17,
+            0
+          ],
+          "color": "#fffcf5",
+          "distance": 30,
+          "intensity": 22
+        }
+      ]
+    },
+    "jhansiRaniHostel": {
+      "id": "jhansiRaniHostel",
+      "file": "res://assets/models/interiors/jhansiRaniHostel.glb",
+      "meshes": 2967,
+      "triangles": 162842,
+      "bytes": 13366344,
+      "spawnPoint": [
+        0,
+        0.15,
+        -19.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "jhansi-rani-exit",
+        "label": "Exit Jhansi Rani Block to Campus",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0.15,
+          -21.2
+        ],
+        "radius": 2.4,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "jr-lift-0",
+          "label": "Jhansi Rani Lift: Floor 1 → Floor 2",
+          "action": "use-lift",
+          "position": [
+            10.6,
+            0.12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            10.6,
+            4.35,
+            2.4
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "jr-lift-1",
+          "label": "Jhansi Rani Lift: Floor 2 → Floor 3",
+          "action": "use-lift",
+          "position": [
+            10.6,
+            4.32,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            10.6,
+            8.55,
+            2.4
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "jr-lift-2",
+          "label": "Jhansi Rani Lift: Floor 3 → Floor 4",
+          "action": "use-lift",
+          "position": [
+            10.6,
+            8.52,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            10.6,
+            12.75,
+            2.4
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "jr-lift-3",
+          "label": "Jhansi Rani Lift: Floor 4 → Floor 5",
+          "action": "use-lift",
+          "position": [
+            10.6,
+            12.72,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            10.6,
+            16.95,
+            2.4
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "jr-lift-4",
+          "label": "Jhansi Rani Lift: Floor 5 → Floor 6",
+          "action": "use-lift",
+          "position": [
+            10.6,
+            16.92,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            10.6,
+            21.15,
+            2.4
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "jr-lift-5",
+          "label": "Jhansi Rani Lift: Floor 6 → Floor 7",
+          "action": "use-lift",
+          "position": [
+            10.6,
+            21.12,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            10.6,
+            25.35,
+            2.4
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "jr-lift-6",
+          "label": "Jhansi Rani Lift: Floor 7 → Floor 1",
+          "action": "use-lift",
+          "position": [
+            10.6,
+            25.32,
+            0
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            10.6,
+            0.15,
+            2.4
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": [
+        {
+          "pos": [
+            -24,
+            3.6,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            0,
+            3.6,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            24,
+            3.6,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -24,
+            7.8,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            0,
+            7.8,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            24,
+            7.8,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -24,
+            12,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            0,
+            12,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            24,
+            12,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -24,
+            16.2,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            0,
+            16.2,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            24,
+            16.2,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -24,
+            20.4,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            0,
+            20.4,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            24,
+            20.4,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -24,
+            24.6,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            0,
+            24.6,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            24,
+            24.6,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -24,
+            28.8,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            0,
+            28.8,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            24,
+            28.8,
+            0
+          ],
+          "color": "#fff2dc",
+          "distance": 30,
+          "intensity": 18
+        }
+      ]
+    },
+    "orianaHavenHostel": {
+      "id": "orianaHavenHostel",
+      "file": "res://assets/models/interiors/orianaHavenHostel.glb",
+      "meshes": 1996,
+      "triangles": 51218,
+      "bytes": 5818280,
+      "spawnPoint": [
+        0,
+        0.15,
+        -18
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "oriana-haven-exit",
+        "label": "Exit Oriana Haven (Ida Scudder Block)",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0.15,
+          -20.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "orianaHavenHostel-lift-0",
+          "label": "ORIANA HAVEN Lift: Floor 1 → Floor 2",
+          "action": "use-lift",
+          "position": [
+            4.7,
+            0.12,
+            14
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            4.7,
+            4.35,
+            16.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "orianaHavenHostel-lift-1",
+          "label": "ORIANA HAVEN Lift: Floor 2 → Floor 3",
+          "action": "use-lift",
+          "position": [
+            4.7,
+            4.32,
+            14
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            4.7,
+            8.55,
+            16.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "orianaHavenHostel-lift-2",
+          "label": "ORIANA HAVEN Lift: Floor 3 → Floor 4",
+          "action": "use-lift",
+          "position": [
+            4.7,
+            8.52,
+            14
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            4.7,
+            12.75,
+            16.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "orianaHavenHostel-lift-3",
+          "label": "ORIANA HAVEN Lift: Floor 4 → Floor 5",
+          "action": "use-lift",
+          "position": [
+            4.7,
+            12.72,
+            14
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            4.7,
+            16.95,
+            16.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "orianaHavenHostel-lift-4",
+          "label": "ORIANA HAVEN Lift: Floor 5 → Floor 6",
+          "action": "use-lift",
+          "position": [
+            4.7,
+            16.92,
+            14
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            4.7,
+            21.15,
+            16.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "orianaHavenHostel-lift-5",
+          "label": "ORIANA HAVEN Lift: Floor 6 → Floor 1",
+          "action": "use-lift",
+          "position": [
+            4.7,
+            21.12,
+            14
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            4.7,
+            0.15,
+            16.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": [
+        {
+          "pos": [
+            -21,
+            3.6,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            3.6,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            21,
+            3.6,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -21,
+            7.8,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            7.8,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            21,
+            7.8,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -21,
+            12,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            12,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            21,
+            12,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -21,
+            16.2,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            16.2,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            21,
+            16.2,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -21,
+            20.4,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            20.4,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            21,
+            20.4,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -21,
+            24.6,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            24.6,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            21,
+            24.6,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        }
+      ]
+    },
+    "auroraHallHostel": {
+      "id": "auroraHallHostel",
+      "file": "res://assets/models/interiors/auroraHallHostel.glb",
+      "meshes": 2325,
+      "triangles": 57736,
+      "bytes": 6545796,
+      "spawnPoint": [
+        0,
+        0.15,
+        -18
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "aurora-hall-exit",
+        "label": "Exit Aurora Hall (Suu Kyi Block)",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0.15,
+          -20.2
+        ],
+        "radius": 2.5,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "auroraHallHostel-lift-0",
+          "label": "AURORA HALL Lift: Floor 1 → Floor 2",
+          "action": "use-lift",
+          "position": [
+            4.7,
+            0.12,
+            14
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            4.7,
+            4.35,
+            16.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "auroraHallHostel-lift-1",
+          "label": "AURORA HALL Lift: Floor 2 → Floor 3",
+          "action": "use-lift",
+          "position": [
+            4.7,
+            4.32,
+            14
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            4.7,
+            8.55,
+            16.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "auroraHallHostel-lift-2",
+          "label": "AURORA HALL Lift: Floor 3 → Floor 4",
+          "action": "use-lift",
+          "position": [
+            4.7,
+            8.52,
+            14
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            4.7,
+            12.75,
+            16.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "auroraHallHostel-lift-3",
+          "label": "AURORA HALL Lift: Floor 4 → Floor 5",
+          "action": "use-lift",
+          "position": [
+            4.7,
+            12.72,
+            14
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            4.7,
+            16.95,
+            16.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "auroraHallHostel-lift-4",
+          "label": "AURORA HALL Lift: Floor 5 → Floor 6",
+          "action": "use-lift",
+          "position": [
+            4.7,
+            16.92,
+            14
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            4.7,
+            21.15,
+            16.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "auroraHallHostel-lift-5",
+          "label": "AURORA HALL Lift: Floor 6 → Floor 7",
+          "action": "use-lift",
+          "position": [
+            4.7,
+            21.12,
+            14
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            4.7,
+            25.35,
+            16.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "auroraHallHostel-lift-6",
+          "label": "AURORA HALL Lift: Floor 7 → Floor 1",
+          "action": "use-lift",
+          "position": [
+            4.7,
+            25.32,
+            14
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            4.7,
+            0.15,
+            16.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": [
+        {
+          "pos": [
+            -21,
+            3.6,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            3.6,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            21,
+            3.6,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -21,
+            7.8,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            7.8,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            21,
+            7.8,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -21,
+            12,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            12,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            21,
+            12,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -21,
+            16.2,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            16.2,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            21,
+            16.2,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -21,
+            20.4,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            20.4,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            21,
+            20.4,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -21,
+            24.6,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            24.6,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            21,
+            24.6,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            -21,
+            28.8,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            0,
+            28.8,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        },
+        {
+          "pos": [
+            21,
+            28.8,
+            0
+          ],
+          "color": "#fff4e2",
+          "distance": 32,
+          "intensity": 20
+        }
+      ]
+    },
+    "cdmmBlock": {
+      "id": "cdmmBlock",
+      "file": "res://assets/models/interiors/cdmmBlock.glb",
+      "meshes": 448,
+      "triangles": 8874,
+      "bytes": 1344340,
+      "spawnPoint": [
+        0,
+        0,
+        8.2
+      ],
+      "backSpawnPoint": null,
+      "exitTrigger": {
+        "id": "cdmm-exit",
+        "label": "Exit CDMM Building to Chandra Avenue",
+        "action": "exit-interior",
+        "position": [
+          0,
+          0,
+          10.2
+        ],
+        "radius": 2.4,
+        "targetPos": null,
+        "targetInterior": null,
+        "spawnKey": null,
+        "exitSide": null,
+        "returnSpawn": null
+      },
+      "backExitTrigger": null,
+      "liftTriggers": [
+        {
+          "id": "cdmm-lift-f1",
+          "label": "CDMM Lift: Floor 1 → Floor 2",
+          "action": "use-lift",
+          "position": [
+            -15.6,
+            0,
+            7.2
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -13.8,
+            4.2,
+            7.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "cdmm-lift-f2",
+          "label": "CDMM Lift: Floor 2 → Floor 3",
+          "action": "use-lift",
+          "position": [
+            -15.6,
+            4.2,
+            7.2
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -13.8,
+            8.4,
+            7.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        },
+        {
+          "id": "cdmm-lift-f3",
+          "label": "CDMM Lift: Floor 3 → Floor 1",
+          "action": "use-lift",
+          "position": [
+            -15.6,
+            8.4,
+            7.2
+          ],
+          "radius": 2.2,
+          "targetPos": [
+            -13.8,
+            0,
+            7.2
+          ],
+          "targetInterior": null,
+          "spawnKey": null,
+          "exitSide": null,
+          "returnSpawn": null
+        }
+      ],
+      "lights": [
+        {
+          "pos": [
+            -10,
+            3.6,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 26,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            0,
+            3.6,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 26,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            10,
+            3.6,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 26,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -10,
+            7.8,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 26,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            0,
+            7.8,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 26,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            10,
+            7.8,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 26,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            -10,
+            12,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 26,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            0,
+            12,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 26,
+          "intensity": 18
+        },
+        {
+          "pos": [
+            10,
+            12,
+            0
+          ],
+          "color": "#fff5e4",
+          "distance": 26,
+          "intensity": 18
+        }
+      ]
+    }
+  },
+  "exteriorTriggers": [
+    {
+      "id": "mgr-entrance",
+      "label": "Enter Dr. M.G.R Block",
+      "action": "enter-interior",
+      "position": [
+        0,
+        0,
+        -21.4
+      ],
+      "radius": 2.6,
+      "targetPos": null,
+      "targetInterior": "mgrBlock",
+      "spawnKey": "front",
+      "exitSide": null,
+      "returnSpawn": [
+        0,
+        0,
+        -10
+      ]
+    },
+    {
+      "id": "mgr-back-entrance",
+      "label": "Enter Dr. M.G.R Block (Back Entrance)",
+      "action": "enter-interior",
+      "position": [
+        0,
+        0,
+        -74
+      ],
+      "radius": 3,
+      "targetPos": null,
+      "targetInterior": "mgrBlock",
+      "spawnKey": "back",
+      "exitSide": null,
+      "returnSpawn": [
+        0,
+        0,
+        -76.6
+      ]
+    },
+    {
+      "id": "cdmm-enter",
+      "label": "Enter CDMM Building (Disaster Research & Labs)",
+      "action": "enter-interior",
+      "position": [
+        -92,
+        0,
+        -22.05
+      ],
+      "radius": 3,
+      "targetPos": null,
+      "targetInterior": "cdmmBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        -92,
+        0,
+        -19.45
+      ]
+    },
+    {
+      "id": "library-entrance",
+      "label": "Enter Periyar EVR Central Library",
+      "action": "enter-interior",
+      "position": [
+        92,
+        0,
+        -33
+      ],
+      "radius": 2.8,
+      "targetPos": null,
+      "targetInterior": "library",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        92,
+        0,
+        -28.5
+      ]
+    },
+    {
+      "id": "anna-entrance",
+      "label": "Enter Anna Auditorium (2500 Capacity)",
+      "action": "enter-interior",
+      "position": [
+        10.2,
+        0,
+        -126
+      ],
+      "radius": 3,
+      "targetPos": null,
+      "targetInterior": "annaAuditorium",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        14,
+        0,
+        -126
+      ]
+    },
+    {
+      "id": "smv-entrance",
+      "label": "Enter Sir M. Visvesvaraya Block (SMV Hexagon)",
+      "action": "enter-interior",
+      "position": [
+        162,
+        0,
+        -23.1
+      ],
+      "radius": 3.2,
+      "targetPos": null,
+      "targetInterior": "smvBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        162,
+        0,
+        -20.1
+      ]
+    },
+    {
+      "id": "gdn-entrance",
+      "label": "Enter G.D. Naidu Block",
+      "action": "enter-interior",
+      "position": [
+        -64.3,
+        0,
+        -84
+      ],
+      "radius": 3,
+      "targetPos": null,
+      "targetInterior": "gdnBlock",
+      "spawnKey": "gdn",
+      "exitSide": null,
+      "returnSpawn": [
+        -62.5,
+        0,
+        -84
+      ]
+    },
+    {
+      "id": "hospital-entrance",
+      "label": "Enter VIT Health Centre (Hospital)",
+      "action": "enter-interior",
+      "position": [
+        -114,
+        0,
+        -47.6
+      ],
+      "radius": 3,
+      "targetPos": null,
+      "targetInterior": "hospital",
+      "spawnKey": "hospital",
+      "exitSide": null,
+      "returnSpawn": [
+        -114,
+        0,
+        -44.6
+      ]
+    },
+    {
+      "id": "girls-hostel-entrance",
+      "label": "Enter Luxury Girls Hostel (A & B Block)",
+      "action": "enter-interior",
+      "position": [
+        213,
+        0,
+        1.8
+      ],
+      "radius": 3,
+      "targetPos": null,
+      "targetInterior": "girlsHostel",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        213,
+        0,
+        -1.2
+      ]
+    },
+    {
+      "id": "tt-entrance",
+      "label": "Enter VIT Technology Tower (8 Floors)",
+      "action": "enter-interior",
+      "position": [
+        333.5,
+        0,
+        -191
+      ],
+      "radius": 4.9,
+      "targetPos": null,
+      "targetInterior": "technologyTower",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        333.5,
+        0,
+        -190.5
+      ]
+    },
+    {
+      "id": "mhHBlock-enter",
+      "label": "Enter MH H Block (Mess & 2/3/4/6-Bed Rooms)",
+      "action": "enter-interior",
+      "position": [
+        90,
+        0,
+        -309.8
+      ],
+      "radius": 3.4,
+      "targetPos": null,
+      "targetInterior": "mhHBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        90,
+        0,
+        -307.5
+      ]
+    },
+    {
+      "id": "mhJBlock-enter",
+      "label": "Enter MH J Block (Mess & 2/3/4/6-Bed Rooms)",
+      "action": "enter-interior",
+      "position": [
+        195,
+        0,
+        -309.8
+      ],
+      "radius": 3.4,
+      "targetPos": null,
+      "targetInterior": "mhJBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        195,
+        0,
+        -307.5
+      ]
+    },
+    {
+      "id": "mhABlock-enter",
+      "label": "Enter MH A Block (Mess & 2/3/4/6-Bed Rooms)",
+      "action": "enter-interior",
+      "position": [
+        85,
+        0,
+        -382.8
+      ],
+      "radius": 3.4,
+      "targetPos": null,
+      "targetInterior": "mhABlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        85,
+        0,
+        -380.4
+      ]
+    },
+    {
+      "id": "mhCBlock-enter",
+      "label": "Enter MH C Block (Mess & 2/3/4/6-Bed Rooms)",
+      "action": "enter-interior",
+      "position": [
+        186,
+        0,
+        -382.8
+      ],
+      "radius": 3.4,
+      "targetPos": null,
+      "targetInterior": "mhCBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        186,
+        0,
+        -380.4
+      ]
+    },
+    {
+      "id": "mhDBlock-enter",
+      "label": "Enter MH D Block (Mess & 2/3/4/6-Bed Rooms)",
+      "action": "enter-interior",
+      "position": [
+        288,
+        0,
+        -386.2
+      ],
+      "radius": 3.4,
+      "targetPos": null,
+      "targetInterior": "mhDBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        288,
+        0,
+        -383.8
+      ]
+    },
+    {
+      "id": "mhDAnnex-enter",
+      "label": "Enter MH D Annex (Mess & 2/3/4/6-Bed Rooms)",
+      "action": "enter-interior",
+      "position": [
+        288,
+        0,
+        -433.2
+      ],
+      "radius": 3.4,
+      "targetPos": null,
+      "targetInterior": "mhDAnnex",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        288,
+        0,
+        -430.8
+      ]
+    },
+    {
+      "id": "mhEBlock-enter",
+      "label": "Enter MH E Block (Mess & 2/3/4/6-Bed Rooms)",
+      "action": "enter-interior",
+      "position": [
+        412,
+        0,
+        -386.2
+      ],
+      "radius": 3.4,
+      "targetPos": null,
+      "targetInterior": "mhEBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        412,
+        0,
+        -383.8
+      ]
+    },
+    {
+      "id": "mhGBlock-enter",
+      "label": "Enter MH G Block (Mess & 2/3/4/6-Bed Rooms)",
+      "action": "enter-interior",
+      "position": [
+        412,
+        0,
+        -433.2
+      ],
+      "radius": 3.4,
+      "targetPos": null,
+      "targetInterior": "mhGBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        412,
+        0,
+        -430.8
+      ]
+    },
+    {
+      "id": "indoor-stadium-enter",
+      "label": "Enter VIT Indoor Stadium (4 Floors • 16 Sports)",
+      "action": "enter-interior",
+      "position": [
+        342,
+        0,
+        -316.6
+      ],
+      "radius": 3.8,
+      "targetPos": null,
+      "targetInterior": "indoorStadium",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        342,
+        0,
+        -319.8
+      ]
+    },
+    {
+      "id": "mhFBlock-enter",
+      "label": "Enter MH F Block (Mess & 2/3/4/6-Bed Rooms)",
+      "action": "enter-interior",
+      "position": [
+        201,
+        0,
+        -468.55
+      ],
+      "radius": 3.4,
+      "targetPos": null,
+      "targetInterior": "mhFBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        201,
+        0,
+        -465.65
+      ]
+    },
+    {
+      "id": "mhBBlock-enter",
+      "label": "Enter MH B Block (Mess & 2/3/4/6-Bed Rooms)",
+      "action": "enter-interior",
+      "position": [
+        113.06,
+        0,
+        -505.09
+      ],
+      "radius": 3.4,
+      "targetPos": null,
+      "targetInterior": "mhBBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        112.76,
+        0,
+        -502.01
+      ]
+    },
+    {
+      "id": "mhBAnnex-enter",
+      "label": "Enter MH B Annexe (Mess & 2/3/4/6-Bed Rooms)",
+      "action": "enter-interior",
+      "position": [
+        87.1,
+        0,
+        -534.09
+      ],
+      "radius": 3.4,
+      "targetPos": null,
+      "targetInterior": "mhBAnnex",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        86.81,
+        0,
+        -531.01
+      ]
+    },
+    {
+      "id": "mhQBlock-enter",
+      "label": "Enter MH Q Block (12 Floors · Mess & Rooms)",
+      "action": "enter-interior",
+      "position": [
+        810.9,
+        0,
+        -347
+      ],
+      "radius": 3.6,
+      "targetPos": null,
+      "targetInterior": "mhQBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        815.9,
+        0,
+        -347
+      ]
+    },
+    {
+      "id": "mhRBlock-enter",
+      "label": "Enter MH R Block (6 Floors · Mess & Rooms)",
+      "action": "enter-interior",
+      "position": [
+        772,
+        0,
+        -299.2
+      ],
+      "radius": 3.6,
+      "targetPos": null,
+      "targetInterior": "mhRBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        772,
+        0,
+        -296.2
+      ]
+    },
+    {
+      "id": "mhPBlock-enter",
+      "label": "Enter MH P Block (11 Floors · Mess & Rooms)",
+      "action": "enter-interior",
+      "position": [
+        847.5,
+        0,
+        -356
+      ],
+      "radius": 3.6,
+      "targetPos": null,
+      "targetInterior": "mhPBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        844.5,
+        0,
+        -356
+      ]
+    },
+    {
+      "id": "mhKBlock-enter",
+      "label": "Enter MH K Block (6 Floors · Mess & Rooms)",
+      "action": "enter-interior",
+      "position": [
+        632,
+        0,
+        -285.9
+      ],
+      "radius": 3.5,
+      "targetPos": null,
+      "targetInterior": "mhKBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        632,
+        0,
+        -289.1
+      ]
+    },
+    {
+      "id": "mhLBlock-enter",
+      "label": "Enter MH L Block (7 Floors · Mess & Rooms)",
+      "action": "enter-interior",
+      "position": [
+        706,
+        0,
+        -285.9
+      ],
+      "radius": 3.5,
+      "targetPos": null,
+      "targetInterior": "mhLBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        706,
+        0,
+        -289.1
+      ]
+    },
+    {
+      "id": "mhMBlock-enter",
+      "label": "Enter MH M Block (5 Floors · Mess & Rooms)",
+      "action": "enter-interior",
+      "position": [
+        816,
+        0,
+        -284.4
+      ],
+      "radius": 3.5,
+      "targetPos": null,
+      "targetInterior": "mhMBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        816,
+        0,
+        -287.6
+      ]
+    },
+    {
+      "id": "mhNBlock-enter",
+      "label": "Enter MH N Block (8 Floors · Mess & Rooms)",
+      "action": "enter-interior",
+      "position": [
+        838,
+        0,
+        -419.1
+      ],
+      "radius": 3.5,
+      "targetPos": null,
+      "targetInterior": "mhNBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        838,
+        0,
+        -415.9
+      ]
+    },
+    {
+      "id": "mhNAnnex-enter",
+      "label": "Enter MH N Annex (6 Floors · Mess & Rooms)",
+      "action": "enter-interior",
+      "position": [
+        850,
+        0,
+        -465.6
+      ],
+      "radius": 3.5,
+      "targetPos": null,
+      "targetInterior": "mhNAnnex",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        850,
+        0,
+        -462.4
+      ]
+    },
+    {
+      "id": "mhTBlock-enter",
+      "label": "Enter MH T Block (10 Floors · Mess & Rooms)",
+      "action": "enter-interior",
+      "position": [
+        996,
+        0,
+        -411.1
+      ],
+      "radius": 3.5,
+      "targetPos": null,
+      "targetInterior": "mhTBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        996,
+        0,
+        -407.9
+      ]
+    },
+    {
+      "id": "lhSBlock-enter",
+      "label": "Enter LH S Block (10 Floors · Mess & Rooms)",
+      "action": "enter-interior",
+      "position": [
+        996,
+        0,
+        -341.1
+      ],
+      "radius": 3.5,
+      "targetPos": null,
+      "targetInterior": "lhSBlock",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        996,
+        0,
+        -337.9
+      ]
+    },
+    {
+      "id": "north-gym-boxing-enter",
+      "label": "Enter Gym, Table Tennis & Boxing Complex (Indoor Arena)",
+      "action": "enter-interior",
+      "position": [
+        485.4,
+        0,
+        -578
+      ],
+      "radius": 3.4,
+      "targetPos": null,
+      "targetInterior": "indoorStadium",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        483.2,
+        0,
+        -578
+      ]
+    },
+    {
+      "id": "tt-annexe-enter",
+      "label": "Enter TT Annexe (Teacher's Cabins)",
+      "action": "enter-interior",
+      "position": [
+        415.4,
+        0,
+        -173
+      ],
+      "radius": 3,
+      "targetPos": null,
+      "targetInterior": "ttAnnexe",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        413.8,
+        0,
+        -173
+      ]
+    },
+    {
+      "id": "balaji-bookstore-enter",
+      "label": "Enter Balaji Book Stores (Stationery & Books)",
+      "action": "enter-interior",
+      "position": [
+        413.9,
+        0,
+        -191.5
+      ],
+      "radius": 3,
+      "targetPos": null,
+      "targetInterior": "balajiBookStore",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        412.3,
+        0,
+        -191.5
+      ]
+    },
+    {
+      "id": "mother-teresa-enter",
+      "label": "Enter Mother Teresa Block (5-Floor Girls Hostel)",
+      "action": "enter-interior",
+      "position": [
+        478,
+        0,
+        -212
+      ],
+      "radius": 3.2,
+      "targetPos": null,
+      "targetInterior": "motherTeresaHostel",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        478,
+        0,
+        -215.4
+      ]
+    },
+    {
+      "id": "women-sports-enter",
+      "label": "Enter VIT Women's Indoor Sports Complex (4 Floors)",
+      "action": "enter-interior",
+      "position": [
+        483,
+        0,
+        -170.2
+      ],
+      "radius": 3.2,
+      "targetPos": null,
+      "targetInterior": "womenSportsComplex",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        483,
+        0,
+        -172
+      ]
+    },
+    {
+      "id": "jhansi-rani-enter",
+      "label": "Enter Jhansi Rani Block (7-Floor Luxury Women Hostel)",
+      "action": "enter-interior",
+      "position": [
+        557,
+        0,
+        -212
+      ],
+      "radius": 3.2,
+      "targetPos": null,
+      "targetInterior": "jhansiRaniHostel",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        557,
+        0,
+        -215.4
+      ]
+    },
+    {
+      "id": "oriana-haven-enter",
+      "label": "Enter Oriana Haven — Ida Scudder Block (6 Floors)",
+      "action": "enter-interior",
+      "position": [
+        633,
+        0,
+        -202.2
+      ],
+      "radius": 3.2,
+      "targetPos": null,
+      "targetInterior": "orianaHavenHostel",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        633,
+        0,
+        -205.8
+      ]
+    },
+    {
+      "id": "aurora-hall-enter",
+      "label": "Enter Aurora Hall — Suu Kyi Block (7 Floors)",
+      "action": "enter-interior",
+      "position": [
+        716,
+        0,
+        -204
+      ],
+      "radius": 3.2,
+      "targetPos": null,
+      "targetInterior": "auroraHallHostel",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        716,
+        0,
+        -207.6
+      ]
+    },
+    {
+      "id": "sjt-enter",
+      "label": "Enter Silver Jubilee Tower (SJT — 8 Floors)",
+      "action": "exit-interior",
+      "position": [
+        841.19,
+        0,
+        -190.81
+      ],
+      "radius": 4.5,
+      "targetPos": null,
+      "targetInterior": "silverJubileeTower",
+      "spawnKey": null,
+      "exitSide": null,
+      "returnSpawn": [
+        838.93,
+        0,
+        -193.07
+      ]
+    }
+  ]
+}

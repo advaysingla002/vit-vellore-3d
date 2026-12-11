@@ -4,6 +4,8 @@ import {
   createSignTexture,
   createWoodTexture,
 } from '../core/textures.js';
+import { addAcademicRoomTech, addOfficeChair } from './labBuilder.js';
+import { createHingedDoor } from '../core/doors.js';
 
 /**
  * Builds an enterable VIT Vellore classroom interior with wooden desks/benches,
@@ -214,13 +216,36 @@ export function buildClassroomInterior(collisionManager) {
     group.add(pt);
   });
 
-  // 8. Exit Door on Back Wall
-  const exitDoor = new THREE.Mesh(
-    new THREE.BoxGeometry(2.0, 2.7, 0.16),
-    new THREE.MeshStandardMaterial({ color: 0x6b4226, roughness: 0.7 })
-  );
-  exitDoor.position.set(0, 1.35, roomD / 2 - 0.22);
-  group.add(exitDoor);
+  // 8. Interactive Hinged Exit Door + Academic Smartboard/Projector/AC/Clock/Noticeboard on Back & Side Wall
+  addAcademicRoomTech(group, {
+    frontWallX: 4.2,
+    frontWallY: 2.3,
+    frontWallZ: -roomD / 2 + 0.25,
+    facingRotY: 0,
+    sideWallX: roomW / 2 - 0.25,
+    sideWallZ: -2.0,
+    sideRotY: -Math.PI / 2,
+    roomCenterX: 0,
+    roomCenterZ: -2.0,
+    ceilY: roomH,
+    boardTitle: 'CSE3001 • SOFTWARE ARCHITECTURE',
+    boardLines: ['Component Modularity & Patterns', 'Clean Real-Time 3D Simulation'],
+  });
+  addOfficeChair(group, 0.6, 0.24, -roomD / 2 + 2.95, 0);
+
+  const exitDoor = createHingedDoor({
+    width: 2.0,
+    height: 2.7,
+    wallThick: 0.2,
+    style: 'oak',
+    swingAngle: 1.4,
+    groupId: G,
+    worldX: 0,
+    worldY: 0,
+    worldZ: roomD / 2 - 0.22,
+  });
+  exitDoor.root.position.set(0, 0, roomD / 2 - 0.22);
+  group.add(exitDoor.root);
 
   const exitSignTex = createSignTexture('EXIT', {
     width: 256,

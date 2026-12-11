@@ -1,0 +1,330 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/HUD.gd" id="1_hud"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.05, 0.07, 0.12, 0.78)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.24, 0.62, 0.92, 0.5)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud")
+
+[node name="TopLeftPanel" type="PanelContainer" parent="."]
+offset_left = 18.0
+offset_top = 18.0
+offset_right = 560.0
+offset_bottom = 92.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Margin" type="MarginContainer" parent="TopLeftPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 10
+
+[node name="VBox" type="VBoxContainer" parent="TopLeftPanel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="TelemetryLabel" type="Label" parent="TopLeftPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.56, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 15
+text = "60 FPS  |  16.7 ms  |  VRAM 0 MB  |  4K Ultra  |  Sunny"
+
+[node name="ZoneLabel" type="Label" parent="TopLeftPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.97, 1, 1)
+theme_override_font_sizes/font_size = 19
+text = "VIT Vellore Campus"
+
+[node name="ControlsHint" type="PanelContainer" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -360.0
+offset_top = -52.0
+offset_right = 560.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Label" type="Label" parent="ControlsHint"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.84, 0.9, 0.96, 0.92)
+theme_override_font_sizes/font_size = 13
+text = "WASD Move  |  Shift Sprint  |  Space Jump  |  F Vehicle  |  E Building  |  M Map  |  V Cam  |  G Garage  |  T Weather  |  P Photo  |  Esc Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="InteractPrompt" type="Label" parent="."]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -260.0
+offset_top = -112.0
+offset_right = 260.0
+offset_bottom = -80.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 0.94, 0.62, 1)
+theme_override_font_sizes/font_size = 19
+text = "Press [E] to Interact"
+horizontal_alignment = 1
+
+[node name="SpeedPanel" type="PanelContainer" parent="."]
+visible = false
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -440.0
+offset_top = -84.0
+offset_right = -24.0
+offset_bottom = -24.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Margin" type="MarginContainer" parent="SpeedPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 10
+
+[node name="SpeedLabel" type="Label" parent="SpeedPanel/Margin"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.56, 0.96, 0.72, 1)
+theme_override_font_sizes/font_size = 20
+text = "0 KM/H  |  [E] Exit"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ToastLabel" type="Label" parent="."]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -300.0
+offset_top = 24.0
+offset_right = 300.0
+offset_bottom = 58.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Status"
+horizontal_alignment = 1
+
+[node name="PauseOverlay" type="PanelContainer" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -310.0
+offset_top = -295.0
+offset_right = 310.0
+offset_bottom = 295.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Margin" type="MarginContainer" parent="PauseOverlay"]
+layout_mode = 2
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_bottom = 20
+
+[node name="VBox" type="VBoxContainer" parent="PauseOverlay/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="PauseOverlay/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+text = "VIT Vellore 4K — Settings, Weather & Teleport"
+horizontal_alignment = 1
+
+[node name="ControlsSummary" type="Label" parent="PauseOverlay/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.88, 1, 1)
+theme_override_font_sizes/font_size = 13
+text = "[F] Enter/Exit Vehicle & Boat   |   [E] Enter/Exit Building & Lifts   |   [L] Headlights   |   [V] 1st/3rd Cam   |   [T] Weather"
+horizontal_alignment = 1
+
+[node name="WeatherLabel" type="Label" parent="PauseOverlay/Margin/VBox"]
+layout_mode = 2
+text = "Weather & Time Mode (T):"
+
+[node name="WeatherRow" type="HBoxContainer" parent="PauseOverlay/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="MorningBtn" type="Button" parent="PauseOverlay/Margin/VBox/WeatherRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Morning"
+
+[node name="SunnyBtn" type="Button" parent="PauseOverlay/Margin/VBox/WeatherRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Sunny"
+
+[node name="GoldenBtn" type="Button" parent="PauseOverlay/Margin/VBox/WeatherRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Golden"
+
+[node name="RainBtn" type="Button" parent="PauseOverlay/Margin/VBox/WeatherRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Rain"
+
+[node name="NightBtn" type="Button" parent="PauseOverlay/Margin/VBox/WeatherRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Night"
+
+[node name="CycleBtn" type="Button" parent="PauseOverlay/Margin/VBox/WeatherRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Cycle"
+
+[node name="PresetsLabel" type="Label" parent="PauseOverlay/Margin/VBox"]
+layout_mode = 2
+text = "RTX 4050 Graphics Quality Preset:"
+
+[node name="PresetsRow" type="HBoxContainer" parent="PauseOverlay/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="UltraBtn" type="Button" parent="PauseOverlay/Margin/VBox/PresetsRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "4K Ultra"
+
+[node name="HighBtn" type="Button" parent="PauseOverlay/Margin/VBox/PresetsRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "High (FSR)"
+
+[node name="PerfBtn" type="Button" parent="PauseOverlay/Margin/VBox/PresetsRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Performance"
+
+[node name="VsyncCheck" type="CheckButton" parent="PauseOverlay/Margin/VBox"]
+layout_mode = 2
+button_pressed = true
+text = "V-Sync Enabled"
+
+[node name="TodRow" type="HBoxContainer" parent="PauseOverlay/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TodTitle" type="Label" parent="PauseOverlay/Margin/VBox/TodRow"]
+layout_mode = 2
+text = "Manual Time:"
+
+[node name="TodSlider" type="HSlider" parent="PauseOverlay/Margin/VBox/TodRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 0.0
+max_value = 23.5
+step = 0.25
+value = 13.0
+
+[node name="TodValue" type="Label" parent="PauseOverlay/Margin/VBox/TodRow"]
+custom_minimum_size = Vector2(56, 0)
+layout_mode = 2
+text = "13:00"
+
+[node name="MasterVolRow" type="HBoxContainer" parent="PauseOverlay/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="MasterVolTitle" type="Label" parent="PauseOverlay/Margin/VBox/MasterVolRow"]
+custom_minimum_size = Vector2(126, 0)
+layout_mode = 2
+text = "Master Volume:"
+
+[node name="MasterVolSlider" type="HSlider" parent="PauseOverlay/Margin/VBox/MasterVolRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 0.0
+max_value = 1.0
+step = 0.02
+value = 0.9
+
+[node name="MasterVolValue" type="Label" parent="PauseOverlay/Margin/VBox/MasterVolRow"]
+custom_minimum_size = Vector2(56, 0)
+layout_mode = 2
+text = "90%"
+
+[node name="VehVolRow" type="HBoxContainer" parent="PauseOverlay/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="VehVolTitle" type="Label" parent="PauseOverlay/Margin/VBox/VehVolRow"]
+custom_minimum_size = Vector2(126, 0)
+layout_mode = 2
+text = "Vehicle SFX:"
+
+[node name="VehVolSlider" type="HSlider" parent="PauseOverlay/Margin/VBox/VehVolRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 0.0
+max_value = 1.0
+step = 0.02
+value = 0.9
+
+[node name="VehVolValue" type="Label" parent="PauseOverlay/Margin/VBox/VehVolRow"]
+custom_minimum_size = Vector2(56, 0)
+layout_mode = 2
+text = "90%"
+
+[node name="TeleportRow" type="HBoxContainer" parent="PauseOverlay/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TeleportOption" type="OptionButton" parent="PauseOverlay/Margin/VBox/TeleportRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TeleportBtn" type="Button" parent="PauseOverlay/Margin/VBox/TeleportRow"]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+text = "Teleport"
+
+[node name="ActionsRow" type="HBoxContainer" parent="PauseOverlay/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ResumeBtn" type="Button" parent="PauseOverlay/Margin/VBox/ActionsRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Resume (Esc)"
+
+[node name="QuitBtn" type="Button" parent="PauseOverlay/Margin/VBox/ActionsRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Quit to Desktop"

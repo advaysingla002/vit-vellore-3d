@@ -1,0 +1,60 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/LaFerrariAperta.gd" id="1_laferrari"]
+[ext_resource type="PackedScene" path="res://assets/models/laferrari_aperta.glb" id="2_model"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_chassis"]
+size = Vector3(1.92, 0.34, 4.46)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_upper"]
+size = Vector3(1.74, 0.38, 3.25)
+
+[node name="LaFerrariAperta" type="RigidBody3D"]
+mass = 1365.0
+center_of_mass_mode = 1
+center_of_mass = Vector3(0, -0.42, 0)
+linear_damp = 0.06
+angular_damp = 0.35
+can_sleep = false
+continuous_cd = true
+script = ExtResource("1_laferrari")
+
+[node name="BodyColliderLower" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+shape = SubResource("BoxShape3D_chassis")
+
+[node name="BodyColliderUpper" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, -0.1)
+shape = SubResource("BoxShape3D_upper")
+
+[node name="BodyVisual" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+
+[node name="Model" parent="BodyVisual" instance=ExtResource("2_model")]
+
+[node name="HeadlightLeft" type="SpotLight3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, -6.09804e-09, 0.997564, 0.0697565, 8.72098e-08, 0.0697565, -0.997564, -0.63, 0.34, 1.92)
+visible = false
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 6.2
+spot_range = 48.0
+spot_angle = 36.0
+
+[node name="HeadlightRight" type="SpotLight3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, -6.09804e-09, 0.997564, 0.0697565, 8.72098e-08, 0.0697565, -0.997564, 0.63, 0.34, 1.92)
+visible = false
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 6.2
+spot_range = 48.0
+spot_angle = 36.0
+
+[node name="ChasePivot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.38, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="ChasePivot"]
+spring_length = 5.6
+margin = 0.35
+
+[node name="ChaseCam" type="Camera3D" parent="ChasePivot/SpringArm3D"]
+fov = 65.0
+far = 4500.0

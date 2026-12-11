@@ -1,24 +1,54 @@
 import * as THREE from 'three';
-import { createSignTexture } from '../core/textures.js';
+import {
+  createGraniteTexture,
+  createPlasterNormalTexture,
+  createSignTexture,
+  createWindowGlassTexture,
+} from '../core/textures.js';
 import { createDoubleDoorGate } from '../core/doors.js';
+import { createDetailedWindowBatch } from '../core/architectureHelpers.js';
 import { buildMainGate } from './mainGate.js';
 
 /**
- * Builds VIT Vellore's iconic Dr. M.G.R Block (Main Building) and the Main Gate
- * inspired by the reference photos, complete with AABB colliders and entrance trigger.
+ * Builds VIT Vellore's iconic Dr. M.G.R Block (Main Building) and Main Gate
+ * with true 3D recessed window assemblies, classical cornices, granite plinths,
+ * coffered portico soffit, HVAC rooftop machinery, wave flag, and AABB colliders.
  */
 export function buildMainBuilding(collisionManager) {
   const group = new THREE.Group();
   group.name = 'MainBuildingAndGate';
 
-  const wallMat = new THREE.MeshStandardMaterial({ color: 0xe6dcc8, roughness: 0.78 });
-  const trimMat = new THREE.MeshStandardMaterial({ color: 0xd4c2a3, roughness: 0.72 });
-  const glassMat = new THREE.MeshStandardMaterial({
-    color: 0x1a2c3d,
-    roughness: 0.18,
-    metalness: 0.65,
+  const wallNorm = createPlasterNormalTexture(6, 4);
+  const wallMat = new THREE.MeshStandardMaterial({
+    color: 0xe6dcc8,
+    normalMap: wallNorm,
+    normalScale: new THREE.Vector2(0.45, 0.45),
+    roughness: 0.78,
   });
-  const darkRecessMat = new THREE.MeshStandardMaterial({ color: 0x22262b, roughness: 0.85 });
+  const trimMat = new THREE.MeshStandardMaterial({
+    color: 0xd4c2a3,
+    normalMap: wallNorm,
+    normalScale: new THREE.Vector2(0.4, 0.4),
+    roughness: 0.7,
+  });
+  const graniteBaseMat = new THREE.MeshStandardMaterial({
+    map: createGraniteTexture(8, 1),
+    normalMap: wallNorm,
+    normalScale: new THREE.Vector2(0.5, 0.5),
+    color: 0xa49c90,
+    roughness: 0.65,
+  });
+  const glassMat = new THREE.MeshPhysicalMaterial({
+    color: 0x1a2c3d,
+    map: createWindowGlassTexture('#14283c'),
+    roughness: 0.04,
+    metalness: 0.74,
+    clearcoat: 1.0,
+    clearcoatRoughness: 0.03,
+    envMapIntensity: 2.5,
+  });
+  const bronzeMat = new THREE.MeshStandardMaterial({ color: 0x242c37, roughness: 0.35, metalness: 0.72 });
+  const darkRecessMat = new THREE.MeshStandardMaterial({ color: 0x1d2126, roughness: 0.88 });
 
   // Building base placement: centered at X = 0, Z = -32, facing +Z toward the plaza
   const bz = -32;
@@ -44,35 +74,59 @@ export function buildMainBuilding(collisionManager) {
     wing.receiveShadow = true;
     wingGroup.add(wing);
 
-    // Roof parapet trim
+    // Granite lower plinth + Multi-tier cornice + roof parapet trim
+    const frontPlinth = new THREE.Mesh(
+      new THREE.BoxGeometry(wingWidth + 0.3, 1.05, wingDepth + 0.3),
+      graniteBaseMat
+    );
+    frontPlinth.position.set(0, 0.525, 0);
+    frontPlinth.receiveShadow = true;
+
     const parapet = new THREE.Mesh(
-      new THREE.BoxGeometry(wingWidth + 0.6, 0.9, wingDepth + 0.6),
+      new THREE.BoxGeometry(wingWidth + 0.75, 0.9, wingDepth + 0.75),
       trimMat
     );
     parapet.position.set(0, wingHeight + 0.45, 0);
-    wingGroup.add(parapet);
+    const cornice = new THREE.Mesh(
+      new THREE.BoxGeometry(wingWidth + 1.05, 0.25, wingDepth + 1.05),
+      trimMat
+    );
+    cornice.position.set(0, wingHeight - 0.1, 0);
+    cornice.castShadow = true;
+    wingGroup.add(frontPlinth, parapet, cornice);
 
-    // 4 rows of recessed windows + vertical pilasters on front angled facade
+    // 4 rows of 3D recessed architectural windows + horizontal stone stringcourses
+    const frontWinSpecs = [];
     for (let floor = 0; floor < 4; floor++) {
       const fy = 2.4 + floor * 3.9;
+      if (floor > 0) {
+        const stringCourse = new THREE.Mesh(new THREE.BoxGeometry(wingWidth + 0.3, 0.16, 0.22), trimMat);
+        stringCourse.position.set(0, fy - 1.5, wingDepth / 2 + 0.08);
+        wingGroup.add(stringCourse);
+      }
       for (let col = -6; col <= 6; col++) {
-        const win = new THREE.Mesh(
-          new THREE.BoxGeometry(2.1, 1.8, 0.25),
-          glassMat
-        );
-        win.position.set(col * 3.0, fy, wingDepth / 2 + 0.02);
-        wingGroup.add(win);
+        frontWinSpecs.push({ x: col * 3.0, y: fy, z: wingDepth / 2 + 0.01, ry: 0, w: 2.1, h: 1.85 });
       }
     }
+    createDetailedWindowBatch(wingGroup, frontWinSpecs, 0xd4c2a3);
 
     for (let p = -7; p <= 7; p++) {
       const pilaster = new THREE.Mesh(
-        new THREE.BoxGeometry(0.4, wingHeight, 0.35),
+        new THREE.BoxGeometry(0.42, wingHeight, 0.38),
         trimMat
       );
-      pilaster.position.set(p * 3.0 - 1.5, wingHeight / 2, wingDepth / 2 + 0.12);
+      pilaster.position.set(p * 3.0 - 1.5, wingHeight / 2, wingDepth / 2 + 0.14);
+      pilaster.castShadow = true;
       wingGroup.add(pilaster);
     }
+
+    // Rooftop HVAC chiller housings for authentic elevation realism
+    [-12, 8].forEach((hx) => {
+      const hvac = new THREE.Mesh(new THREE.BoxGeometry(3.2, 1.15, 2.2), bronzeMat);
+      hvac.position.set(hx, wingHeight + 1.35, -1.0);
+      hvac.castShadow = true;
+      wingGroup.add(hvac);
+    });
 
     group.add(wingGroup);
     // Segmented colliders along the angled wing so no oversized AABB sticks out
@@ -83,19 +137,84 @@ export function buildMainBuilding(collisionManager) {
       collisionManager.addCenteredBox(cx, wingHeight / 2, cz, 9.2, wingHeight, wingDepth + 0.4, 'exterior', 'MGR Block Front Wing');
     }
 
-    // Outer West & East end wings + Rear angled NW & NE wings (enclosing the 2 massive courtyards)
+    // Outer West & East end wings + Rear angled NW & NE wings
     const endWing = new THREE.Mesh(new THREE.BoxGeometry(10, wingHeight, 36), wallMat);
     endWing.position.set(dir * 52, wingHeight / 2, bz - 22);
     endWing.castShadow = true;
-    group.add(endWing);
+    const endPlinth = new THREE.Mesh(new THREE.BoxGeometry(10.3, 1.05, 36.3), graniteBaseMat);
+    endPlinth.position.set(dir * 52, 0.525, bz - 22);
+    group.add(endWing, endPlinth);
     collisionManager.addObject(endWing, 'exterior', 'MGR Block Side Wing');
 
+    const endParapet = new THREE.Mesh(new THREE.BoxGeometry(10.75, 0.9, 36.75), trimMat);
+    endParapet.position.set(dir * 52, wingHeight + 0.45, bz - 22);
+    group.add(endParapet);
+
+    const outerX = dir * 57.02;
+    const sideWinSpecs = [];
+    for (let floor = 0; floor < 4; floor++) {
+      const fy = 2.4 + floor * 3.9;
+      for (let wz = -14; wz <= 14; wz += 4.6) {
+        sideWinSpecs.push({
+          x: outerX,
+          y: fy,
+          z: bz - 22 + wz,
+          ry: dir > 0 ? Math.PI / 2 : -Math.PI / 2,
+          w: 2.2,
+          h: 1.85,
+        });
+      }
+      const sLedge = new THREE.Mesh(new THREE.BoxGeometry(0.35, 0.22, 36), trimMat);
+      sLedge.position.set(outerX, fy - 1.1, bz - 22);
+      group.add(sLedge);
+    }
+    createDetailedWindowBatch(group, sideWinSpecs, 0xd4c2a3);
+    for (let pz = -16.5; pz <= 16.5; pz += 4.6) {
+      const sPil = new THREE.Mesh(new THREE.BoxGeometry(0.4, wingHeight, 0.45), trimMat);
+      sPil.position.set(outerX + dir * 0.08, wingHeight / 2, bz - 22 + pz);
+      group.add(sPil);
+    }
+
+    const rearWingGroup = new THREE.Group();
+    rearWingGroup.position.set(wx, 0, bz - 39);
+    rearWingGroup.rotation.y = -dir * 0.16;
+
     const rearWing = new THREE.Mesh(new THREE.BoxGeometry(wingWidth, wingHeight, 10), wallMat);
-    rearWing.position.set(wx, wingHeight / 2, bz - 39);
-    rearWing.rotation.y = -dir * 0.16;
+    rearWing.position.set(0, wingHeight / 2, 0);
     rearWing.castShadow = true;
-    group.add(rearWing);
-    collisionManager.addObject(rearWing, 'exterior', 'MGR Block Rear Wing');
+    rearWing.receiveShadow = true;
+    const rearPlinth = new THREE.Mesh(new THREE.BoxGeometry(wingWidth + 0.3, 1.05, 10.3), graniteBaseMat);
+    rearPlinth.position.set(0, 0.525, 0);
+    rearWingGroup.add(rearWing, rearPlinth);
+
+    const rearParapet = new THREE.Mesh(new THREE.BoxGeometry(wingWidth + 0.75, 0.9, 10.75), trimMat);
+    rearParapet.position.set(0, wingHeight + 0.45, 0);
+    rearWingGroup.add(rearParapet);
+
+    const rearWinSpecs = [];
+    for (let floor = 0; floor < 4; floor++) {
+      const fy = 2.4 + floor * 3.9;
+      for (let col = -6; col <= 6; col++) {
+        rearWinSpecs.push({ x: col * 3.0, y: fy, z: -5.01, ry: Math.PI, w: 2.1, h: 1.85 });
+      }
+      const ledge = new THREE.Mesh(new THREE.BoxGeometry(wingWidth, 0.22, 0.4), trimMat);
+      ledge.position.set(0, fy - 1.1, -5.12);
+      rearWingGroup.add(ledge);
+    }
+    createDetailedWindowBatch(rearWingGroup, rearWinSpecs, 0xd4c2a3);
+    for (let p = -7; p <= 7; p++) {
+      const pilaster = new THREE.Mesh(new THREE.BoxGeometry(0.4, wingHeight, 0.45), trimMat);
+      pilaster.position.set(p * 3.0 - 1.5, wingHeight / 2, -5.15);
+      rearWingGroup.add(pilaster);
+    }
+
+    group.add(rearWingGroup);
+    for (let s = 0; s < 5; s++) {
+      const lx = -17.6 + s * 8.8;
+      const cx = wx + Math.cos(-dir * 0.16) * lx;
+      const cz = bz - 39 - Math.sin(-dir * 0.16) * lx;
+      collisionManager.addCenteredBox(cx, wingHeight / 2, cz, 9.2, wingHeight, 10.4, 'exterior', 'MGR Block Rear Wing');
+    }
   });
 
   // Central Spine connecting Front Portico to Rear Wing between the 2 courtyards
@@ -232,53 +351,68 @@ export function buildMainBuilding(collisionManager) {
   pad.position.set(0, 0.04, bz + 10.6);
   group.add(pad);
 
-  // --- 2b. Back-Side (North) Entrance facing Fleming Road Roundabout ---
+  // --- 2b. Back-Side (North) Entrance facing Fleming Road Roundabout (from Street View photo) ---
   const northZ = bz - 39; // -71
-  const backCanopy = new THREE.Mesh(new THREE.BoxGeometry(10.0, 0.9, 3.6), trimMat);
-  backCanopy.position.set(0, 4.2, northZ - 1.8);
+  // Chamfered polygonal canopy
+  const backCanopy = new THREE.Mesh(new THREE.CylinderGeometry(5.6, 5.6, 1.0, 6), trimMat);
+  backCanopy.position.set(0, 4.3, northZ - 2.6);
   backCanopy.castShadow = true;
   group.add(backCanopy);
 
-  [-4.2, 4.2].forEach((px) => {
-    const p = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.3, 3.8, 8), trimMat);
-    p.position.set(px, 1.9, northZ - 3.1);
+  [-3.8, 3.8].forEach((px) => {
+    const p = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.3, 4.0, 8), trimMat);
+    p.position.set(px, 2.0, northZ - 4.2);
     p.castShadow = true;
     group.add(p);
     collisionManager.addObject(p, 'exterior', 'MGR Back Canopy Pillar');
   });
 
-  const backSign = new THREE.Mesh(
-    new THREE.PlaneGeometry(7.6, 0.8),
-    new THREE.MeshBasicMaterial({
-      map: createSignTexture('Dr. M.G.R BLOCK (NORTH)', {
-        width: 512, height: 96, bgColor: '#d4c2a3', textColor: '#1d1a16', font: 'bold 34px Georgia, serif',
-      }),
-    })
-  );
-  backSign.rotation.y = Math.PI;
-  backSign.position.set(0, 4.22, northZ - 3.63);
-  group.add(backSign);
+  // Wide stone entrance staircase leading up to the back doorway
+  const stepMat = new THREE.MeshStandardMaterial({ color: 0xc2c6cc, roughness: 0.78 });
+  for (let s = 0; s < 5; s++) {
+    const step = new THREE.Mesh(new THREE.BoxGeometry(5.2, 0.18, 0.45), stepMat);
+    step.position.set(0, 0.09 + s * 0.16, northZ - 2.2 + s * 0.42);
+    group.add(step);
+  }
+
+  // Three colorful cylindrical recycling bins with dome lids beside the steps
+  [0x16a34a, 0xdc2626, 0x2563eb].forEach((col, i) => {
+    const bx = -4.6 + i * 0.56;
+    const bz = northZ - 3.6;
+    const bin = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.21, 0.18, 0.72, 12),
+      new THREE.MeshStandardMaterial({ color: col, roughness: 0.5 })
+    );
+    bin.position.set(bx, 0.36, bz);
+    bin.castShadow = true;
+    const dome = new THREE.Mesh(
+      new THREE.SphereGeometry(0.215, 12, 8, 0, Math.PI * 2, 0, Math.PI * 0.5),
+      bronzeMat
+    );
+    dome.position.set(bx, 0.72, bz);
+    group.add(bin, dome);
+  });
 
   const backPad = new THREE.Mesh(
     new THREE.RingGeometry(1.1, 1.5, 24),
     new THREE.MeshBasicMaterial({ color: 0xf5b942, side: THREE.DoubleSide })
   );
   backPad.rotation.x = -Math.PI / 2;
-  backPad.position.set(0, 0.04, northZ - 2.2);
+  backPad.position.set(0, 0.04, northZ - 3.0);
   group.add(backPad);
 
   // Back Entrance Double Glass-and-Brass Doors
-  const backDoorGate = createDoubleDoorGate({ width: 5.4, height: 3.8, style: 'glass-brass' });
-  backDoorGate.position.set(0, 0, northZ - 0.1);
+  const backDoorGate = createDoubleDoorGate({ width: 5.2, height: 3.6, style: 'glass-brass' });
+  backDoorGate.position.set(0, 0.75, northZ - 0.1);
   group.add(backDoorGate);
 
-  // Paved connector path from Back Entrance to Fleming Road Roundabout (z = -73..-76)
+  // Grey stone-paver semicircular driveway connecting Back Entrance to Fleming Road Roundabout
   const backPath = new THREE.Mesh(
-    new THREE.PlaneGeometry(6.4, 8.0),
-    new THREE.MeshStandardMaterial({ color: 0x8b4c42, roughness: 0.85 })
+    new THREE.PlaneGeometry(14.0, 12.0),
+    new THREE.MeshStandardMaterial({ color: 0x8f949c, roughness: 0.85 })
   );
   backPath.rotation.x = -Math.PI / 2;
-  backPath.position.set(0, 0.02, northZ - 5.2);
+  backPath.position.set(0, 0.02, northZ - 7.5);
   group.add(backPath);
 
   // --- 3. Iconic VIT Main Gate (at South end Z = 44) ---
@@ -292,14 +426,15 @@ export function buildMainBuilding(collisionManager) {
     action: 'enter-interior',
     targetInterior: 'mgrBlock',
     spawnKey: 'front',
+    returnSpawn: new THREE.Vector3(0, 0, bz + 22),
     returnYaw: 0,
     returnCamYaw: Math.PI,
   };
 
   const backEntranceTrigger = {
     id: 'mgr-back-entrance',
-    position: new THREE.Vector3(0, 0, northZ - 2.2),
-    radius: 2.8,
+    position: new THREE.Vector3(0, 0, northZ - 3.0),
+    radius: 3.0,
     label: 'Enter Dr. M.G.R Block (Back Entrance)',
     action: 'enter-interior',
     targetInterior: 'mgrBlock',

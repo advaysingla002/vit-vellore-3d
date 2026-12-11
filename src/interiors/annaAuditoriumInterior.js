@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { buildStairFlightWithRailings } from '../core/stairs.js';
 import { createSignTexture, createWoodTexture } from '../core/textures.js';
 import { createDoubleDoorGate } from '../core/doors.js';
 
@@ -111,29 +112,7 @@ export function buildAnnaAuditoriumInterior(collisionManager) {
 
   // Left & Right Walkable Stage Stairs (allowing player to climb up onto the stage!)
   [stageX - stageW / 2 - 1.4, stageX + stageW / 2 + 1.4].forEach((sx) => {
-    const steps = 6;
-    const stairZStart = -21.0;
-    const stairZEnd = -24.0;
-    const dz = (stairZEnd - stairZStart) / steps;
-    const dy = stageH / steps;
-
-    for (let i = 0; i < steps; i++) {
-      const step = new THREE.Mesh(new THREE.BoxGeometry(2.6, dy, Math.abs(dz)), stageWoodMat);
-      step.position.set(sx, dy * (i + 0.5), stairZStart + dz * (i + 0.5));
-      group.add(step);
-    }
-    collisionManager.addRamp(
-      sx - 1.3,
-      sx + 1.3,
-      stairZEnd,
-      stairZStart,
-      'z',
-      stairZStart,
-      stairZEnd,
-      0,
-      stageH,
-      G
-    );
+    buildStairFlightWithRailings(group, collisionManager, sx - 1.3, sx + 1.3, -21.0, -24.0, 0, stageH, G, 6);
   });
 
   // Speaker Podium on Stage

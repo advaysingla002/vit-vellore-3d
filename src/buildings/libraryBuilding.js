@@ -1,10 +1,14 @@
 import * as THREE from 'three';
 import {
+  createBarkTexture,
   createBrickPaverTexture,
   createGraniteTexture,
+  createLeafBumpTexture,
+  createLeafCanopyTexture,
   createSignTexture,
 } from '../core/textures.js';
 import { createDoubleDoorGate } from '../core/doors.js';
+import { createDetailedWindowBatch } from '../core/architectureHelpers.js';
 
 /**
  * Builds VIT Vellore's Periyar EVR Central Library (to the right/East of Dr. M.G.R Block)
@@ -50,24 +54,25 @@ export function buildLibraryBuilding(collisionManager) {
     const cornerGlass = new THREE.Mesh(new THREE.BoxGeometry(4.2, 13.4, 0.3), glassMat);
     cornerGlass.position.set(lx + dx * 1.15, 6.8, lz + 7.55);
     group.add(cornerGlass);
+  });
 
-    // 3 narrow vertical slit windows per floor on flanking concrete piers
+  // 3 Wide Horizontal 3D Framed Curtain-Wall Bands on Central Facade + Side Wing Vertical Recessed Slits
+  const libWinSpecs = [];
+  [-13.5, 13.5].forEach((dx) => {
     for (let fl = 0; fl < 4; fl++) {
       const fy = 2.0 + fl * 3.4;
-      [-1.0, 0, 1.0].forEach((sx) => {
-        const slit = new THREE.Mesh(new THREE.BoxGeometry(0.55, 1.8, 0.25), glassMat);
-        slit.position.set(lx + (dx > 0 ? 11.4 : -11.4) + sx * 0.85, fy, lz + 7.58);
-        group.add(slit);
+      [-0.85, 0, 0.85].forEach((sx) => {
+        libWinSpecs.push({ x: lx + (dx > 0 ? 11.4 : -11.4) + sx, y: fy, z: lz + 7.51, ry: 0, w: 0.65, h: 1.85 });
       });
     }
   });
-
-  // 3 Wide Horizontal Dark-Glass Curtain-Wall Bands on Central Facade
   [4.8, 8.4, 12.0].forEach((wy) => {
-    const band = new THREE.Mesh(new THREE.BoxGeometry(18.2, 2.75, 0.3), glassMat);
-    band.position.set(lx, wy, lz + 12.06);
-    group.add(band);
+    [-6.0, 0, 6.0].forEach((wxOff) => {
+      libWinSpecs.push({ x: lx + wxOff, y: wy, z: lz + 12.01, ry: 0, w: 5.4, h: 2.65 });
+      libWinSpecs.push({ x: lx + wxOff, y: wy, z: lz - 12.01, ry: Math.PI, w: 5.4, h: 2.4 });
+    });
   });
+  createDetailedWindowBatch(group, libWinSpecs, 0xd4c3a4);
 
   // Ground floor entrance glass & framed automatic entrance doors
   const lobbyGlass = new THREE.Mesh(new THREE.BoxGeometry(7.2, 3.2, 0.3), glassMat);
@@ -123,28 +128,33 @@ export function buildLibraryBuilding(collisionManager) {
   pad.position.set(lx, 0.04, lz + 15.0);
   group.add(pad);
 
-  // Side Entry Walkway from the road between MGR Block & Library (x = 64 -> Library portico)
+  // Side Entry Walkway from the East edge of the road (x = 68 -> Library portico)
   const sideWalkway = new THREE.Mesh(
-    new THREE.PlaneGeometry(24, 5.2),
+    new THREE.PlaneGeometry(20, 5.2),
     new THREE.MeshStandardMaterial({ map: stoneTex, color: 0xd9d6ce, roughness: 0.82 })
   );
   sideWalkway.rotation.x = -Math.PI / 2;
-  sideWalkway.position.set(76, 0.026, lz + 15.0);
+  sideWalkway.position.set(78, 0.026, lz + 15.0);
   sideWalkway.receiveShadow = true;
   group.add(sideWalkway);
 
-  // Decorative Stone Planter Pillars flanking the Library side entry at the road
+  // Decorative Stone Planter Pillars flanking the Library side entry off the road (x = 69.2)
   [-3.2, 3.2].forEach((dz) => {
     const planter = new THREE.Mesh(new THREE.BoxGeometry(1.2, 1.1, 1.2), wallMat);
-    planter.position.set(67.2, 0.55, lz + 15.0 + dz);
+    planter.position.set(69.2, 0.55, lz + 15.0 + dz);
     planter.castShadow = true;
     const bush = new THREE.Mesh(
-      new THREE.DodecahedronGeometry(0.65, 1),
-      new THREE.MeshStandardMaterial({ color: 0x3e8232, roughness: 0.85 })
+      new THREE.IcosahedronGeometry(0.65, 2),
+      new THREE.MeshStandardMaterial({
+        map: createLeafCanopyTexture('#3e8232'),
+        bumpMap: createLeafBumpTexture(),
+        bumpScale: 0.12,
+        roughness: 0.85,
+      })
     );
-    bush.position.set(67.2, 1.35, lz + 15.0 + dz);
+    bush.position.set(69.2, 1.35, lz + 15.0 + dz);
     group.add(planter, bush);
-    collisionManager.addCenteredBox(67.2, 0.6, lz + 15.0 + dz, 1.2, 1.2, 1.2, 'exterior', 'Library Planter');
+    collisionManager.addCenteredBox(69.2, 0.6, lz + 15.0 + dz, 1.2, 1.2, 1.2, 'exterior', 'Library Planter');
   });
 
   // 2. Beautiful Front Landscaped Garden with Sunken Reflecting Pool
@@ -157,6 +167,7 @@ export function buildLibraryBuilding(collisionManager) {
     label: 'Enter Periyar EVR Central Library',
     action: 'enter-interior',
     targetInterior: 'library',
+    returnSpawn: new THREE.Vector3(lx, 0, lz + 19.5),
   };
 
   return {
@@ -229,13 +240,18 @@ function _buildLibraryGarden(group, collisionManager, gx, gz) {
 
   [-7.5, 12.5].forEach((dx) => {
     const trunk = new THREE.Mesh(
-      new THREE.CylinderGeometry(0.14, 0.2, 1.6, 7),
-      new THREE.MeshStandardMaterial({ color: 0x6b4b32 })
+      new THREE.CylinderGeometry(0.14, 0.2, 1.6, 10),
+      new THREE.MeshStandardMaterial({ map: createBarkTexture('#6b4b32'), roughness: 0.88 })
     );
     trunk.position.set(gx + dx, 0.8, gz - 4.2);
     const topiary = new THREE.Mesh(
-      new THREE.DodecahedronGeometry(1.15, 1),
-      new THREE.MeshStandardMaterial({ color: 0x6ba649, roughness: 0.85 })
+      new THREE.IcosahedronGeometry(1.15, 2),
+      new THREE.MeshStandardMaterial({
+        map: createLeafCanopyTexture('#6ba649'),
+        bumpMap: createLeafBumpTexture(),
+        bumpScale: 0.12,
+        roughness: 0.84,
+      })
     );
     topiary.position.set(gx + dx, 2.1, gz - 4.2);
     topiary.castShadow = true;

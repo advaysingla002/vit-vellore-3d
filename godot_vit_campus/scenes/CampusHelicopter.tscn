@@ -1,0 +1,283 @@
+[gd_scene load_steps=26 format=3]
+
+[ext_resource type="Script" path="res://scripts/CampusHelicopter.gd" id="1_heli"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_heli"]
+size = Vector3(2.3, 2.8, 5.6)
+
+[sub_resource type="StandardMaterial3D" id="Mat_navy"]
+albedo_color = Color(0.06, 0.18, 0.42, 1)
+metallic = 0.55
+roughness = 0.26
+
+[sub_resource type="StandardMaterial3D" id="Mat_silver"]
+albedo_color = Color(0.92, 0.94, 0.96, 1)
+metallic = 0.38
+roughness = 0.28
+
+[sub_resource type="StandardMaterial3D" id="Mat_gold"]
+albedo_color = Color(0.96, 0.72, 0.12, 1)
+metallic = 0.6
+roughness = 0.3
+
+[sub_resource type="StandardMaterial3D" id="Mat_canopy"]
+transparency = 1
+albedo_color = Color(0.14, 0.28, 0.42, 0.38)
+metallic = 0.25
+roughness = 0.08
+
+[sub_resource type="StandardMaterial3D" id="Mat_steel"]
+albedo_color = Color(0.26, 0.3, 0.36, 1)
+metallic = 0.8
+roughness = 0.32
+
+[sub_resource type="StandardMaterial3D" id="Mat_blade"]
+albedo_color = Color(0.12, 0.14, 0.18, 1)
+metallic = 0.35
+roughness = 0.45
+
+[sub_resource type="StandardMaterial3D" id="Mat_blur"]
+transparency = 1
+cull_mode = 2
+albedo_color = Color(0.25, 0.28, 0.32, 0.22)
+roughness = 0.5
+
+[sub_resource type="StandardMaterial3D" id="Mat_strobe_red"]
+albedo_color = Color(1, 0.12, 0.12, 1)
+emission_enabled = true
+emission = Color(1, 0.12, 0.12, 1)
+emission_energy_multiplier = 2.0
+
+[sub_resource type="StandardMaterial3D" id="Mat_strobe_green"]
+albedo_color = Color(0.12, 0.95, 0.32, 1)
+emission_enabled = true
+emission = Color(0.12, 0.95, 0.32, 1)
+emission_energy_multiplier = 2.0
+
+[sub_resource type="StandardMaterial3D" id="Mat_strobe_white"]
+albedo_color = Color(1, 0.98, 0.92, 1)
+emission_enabled = true
+emission = Color(1, 0.98, 0.92, 1)
+emission_energy_multiplier = 1.6
+
+[sub_resource type="SphereMesh" id="Mesh_fuselage"]
+radius = 1.15
+height = 2.1
+
+[sub_resource type="SphereMesh" id="Mesh_canopy"]
+radius = 1.05
+height = 1.75
+
+[sub_resource type="BoxMesh" id="Mesh_cowling"]
+size = Vector3(1.15, 0.65, 2.35)
+
+[sub_resource type="CylinderMesh" id="Mesh_tailboom"]
+top_radius = 0.16
+bottom_radius = 0.36
+height = 4.6
+
+[sub_resource type="BoxMesh" id="Mesh_fin"]
+size = Vector3(0.12, 1.35, 0.85)
+
+[sub_resource type="BoxMesh" id="Mesh_hstab"]
+size = Vector3(1.9, 0.08, 0.45)
+
+[sub_resource type="CylinderMesh" id="Mesh_skid"]
+top_radius = 0.06
+bottom_radius = 0.06
+height = 4.4
+
+[sub_resource type="CylinderMesh" id="Mesh_strut"]
+top_radius = 0.045
+bottom_radius = 0.045
+height = 0.95
+
+[sub_resource type="CylinderMesh" id="Mesh_mast"]
+top_radius = 0.14
+bottom_radius = 0.18
+height = 0.85
+
+[sub_resource type="BoxMesh" id="Mesh_blade"]
+size = Vector3(0.24, 0.035, 4.8)
+
+[sub_resource type="CylinderMesh" id="Mesh_blur_disc"]
+top_radius = 4.6
+bottom_radius = 4.6
+height = 0.02
+radial_segments = 24
+
+[sub_resource type="BoxMesh" id="Mesh_seat"]
+size = Vector3(0.55, 0.72, 0.52)
+
+[sub_resource type="SphereMesh" id="Mesh_strobe"]
+radius = 0.1
+height = 0.2
+
+[node name="CampusHelicopter" type="CharacterBody3D"]
+script = ExtResource("1_heli")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.42, -0.1)
+shape = SubResource("BoxShape3D_heli")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="Fuselage" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1.02, 0, 0, 0, 0.95, 0, 0, 0, 2.05, 0, 1.48, 0.15)
+mesh = SubResource("Mesh_fuselage")
+surface_material_override/0 = SubResource("Mat_navy")
+
+[node name="BellyStripe" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1.04, 0, 0, 0, 0.42, 0, 0, 0, 1.95, 0, 1.06, 0.15)
+mesh = SubResource("Mesh_fuselage")
+surface_material_override/0 = SubResource("Mat_silver")
+
+[node name="TrimBand" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1.06, 0, 0, 0, 0.12, 0, 0, 0, 2.02, 0, 1.32, 0.15)
+mesh = SubResource("Mesh_fuselage")
+surface_material_override/0 = SubResource("Mat_gold")
+
+[node name="CockpitCanopy" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(0.95, 0, 0, 0, 0.85, 0, 0, 0, 1.48, 0, 1.65, -0.95)
+mesh = SubResource("Mesh_canopy")
+surface_material_override/0 = SubResource("Mat_canopy")
+
+[node name="PilotSeatL" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.38, 1.38, -0.82)
+mesh = SubResource("Mesh_seat")
+surface_material_override/0 = SubResource("Mat_steel")
+
+[node name="PilotSeatR" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.38, 1.38, -0.82)
+mesh = SubResource("Mesh_seat")
+surface_material_override/0 = SubResource("Mat_steel")
+
+[node name="EngineCowling" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.38, 0.35)
+mesh = SubResource("Mesh_cowling")
+surface_material_override/0 = SubResource("Mat_silver")
+
+[node name="TailBoom" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 1.75, 3.15)
+mesh = SubResource("Mesh_tailboom")
+surface_material_override/0 = SubResource("Mat_navy")
+
+[node name="TailFin" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 0.939693, 0.34202, 0, -0.34202, 0.939693, 0, 2.25, 5.2)
+mesh = SubResource("Mesh_fin")
+surface_material_override/0 = SubResource("Mat_gold")
+
+[node name="HStabilizer" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.78, 4.55)
+mesh = SubResource("Mesh_hstab")
+surface_material_override/0 = SubResource("Mat_silver")
+
+[node name="SkidL" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -1.02, 0.06, -0.05)
+mesh = SubResource("Mesh_skid")
+surface_material_override/0 = SubResource("Mat_steel")
+
+[node name="SkidR" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 1.02, 0.06, -0.05)
+mesh = SubResource("Mesh_skid")
+surface_material_override/0 = SubResource("Mat_steel")
+
+[node name="StrutFL" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(0.927184, 0.374607, 0, -0.374607, 0.927184, 0, 0, 0, 1, -0.82, 0.48, -0.95)
+mesh = SubResource("Mesh_strut")
+surface_material_override/0 = SubResource("Mat_steel")
+
+[node name="StrutFR" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(0.927184, -0.374607, 0, 0.374607, 0.927184, 0, 0, 0, 1, 0.82, 0.48, -0.95)
+mesh = SubResource("Mesh_strut")
+surface_material_override/0 = SubResource("Mat_steel")
+
+[node name="StrutRL" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(0.927184, 0.374607, 0, -0.374607, 0.927184, 0, 0, 0, 1, -0.82, 0.48, 0.95)
+mesh = SubResource("Mesh_strut")
+surface_material_override/0 = SubResource("Mat_steel")
+
+[node name="StrutRR" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(0.927184, -0.374607, 0, 0.374607, 0.927184, 0, 0, 0, 1, 0.82, 0.48, 0.95)
+mesh = SubResource("Mesh_strut")
+surface_material_override/0 = SubResource("Mat_steel")
+
+[node name="RotorMast" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.85, 0.1)
+mesh = SubResource("Mesh_mast")
+surface_material_override/0 = SubResource("Mat_steel")
+
+[node name="MainRotorPivot" type="Node3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.25, 0.1)
+
+[node name="BladeF" type="MeshInstance3D" parent="VisualRoot/MainRotorPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.4)
+mesh = SubResource("Mesh_blade")
+surface_material_override/0 = SubResource("Mat_blade")
+
+[node name="BladeB" type="MeshInstance3D" parent="VisualRoot/MainRotorPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.4)
+mesh = SubResource("Mesh_blade")
+surface_material_override/0 = SubResource("Mat_blade")
+
+[node name="BladeL" type="MeshInstance3D" parent="VisualRoot/MainRotorPivot"]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -2.4, 0, 0)
+mesh = SubResource("Mesh_blade")
+surface_material_override/0 = SubResource("Mat_blade")
+
+[node name="BladeR" type="MeshInstance3D" parent="VisualRoot/MainRotorPivot"]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 2.4, 0, 0)
+mesh = SubResource("Mesh_blade")
+surface_material_override/0 = SubResource("Mat_blade")
+
+[node name="RotorBlurDisc" type="MeshInstance3D" parent="VisualRoot/MainRotorPivot"]
+visible = false
+mesh = SubResource("Mesh_blur_disc")
+surface_material_override/0 = SubResource("Mat_blur")
+
+[node name="TailRotorPivot" type="Node3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 2.35, 5.25)
+
+[node name="TailBladeV" type="MeshInstance3D" parent="VisualRoot/TailRotorPivot"]
+transform = Transform3D(0.28, 0, 0, 0, 0.28, 0, 0, 0, 0.24, 0, 0, 0)
+mesh = SubResource("Mesh_blade")
+surface_material_override/0 = SubResource("Mat_gold")
+
+[node name="TailBladeH" type="MeshInstance3D" parent="VisualRoot/TailRotorPivot"]
+transform = Transform3D(0.28, 0, 0, 0, -1.22392e-08, 0.24, 0, -0.28, -1.04907e-08, 0, 0, 0)
+mesh = SubResource("Mesh_blade")
+surface_material_override/0 = SubResource("Mat_gold")
+
+[node name="StrobePort" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.12, 1.35, 0.1)
+mesh = SubResource("Mesh_strobe")
+surface_material_override/0 = SubResource("Mat_strobe_red")
+
+[node name="StrobeStarboard" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.12, 1.35, 0.1)
+mesh = SubResource("Mesh_strobe")
+surface_material_override/0 = SubResource("Mat_strobe_green")
+
+[node name="StrobeTail" type="MeshInstance3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.95, 5.38)
+mesh = SubResource("Mesh_strobe")
+surface_material_override/0 = SubResource("Mat_strobe_white")
+
+[node name="Searchlight" type="SpotLight3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 0.906308, -0.422618, 0, 0.422618, 0.906308, 0, 1.0, -2.05)
+visible = false
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 7.5
+spot_range = 135.0
+spot_angle = 34.0
+
+[node name="ChasePivot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="ChasePivot"]
+spring_length = 11.5
+margin = 0.4
+
+[node name="HeliCam" type="Camera3D" parent="ChasePivot/SpringArm3D"]
+fov = 65.0
+far = 4500.0
